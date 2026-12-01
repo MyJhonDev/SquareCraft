@@ -1,0 +1,21 @@
+export const CHUNK_SIZE = 16;
+export const WORLD_HEIGHT = 112;
+export const PAD_SIZE = CHUNK_SIZE + 2;
+export const PAD_HEIGHT = WORLD_HEIGHT + 2;
+export const SEA_LEVEL = 27;
+export const WORLD_LIMIT = 1_000_000;
+export const REACH = 6;
+export const FIXED_STEP = 1 / 120;
+export const DAY_LENGTH = 1200;
+export const PLAYER_WIDTH = 0.6;
+export const PLAYER_HEIGHT = 1.8;
+export const EYE_HEIGHT = 1.62;
+export const GRAVITY = 24;
+export const MAX_STACK = 64;
+export const INVENTORY_SIZE = 36;
+
+export const chunkKey = (x: number, z: number): string => `${x},${z}`;
+export const chunkCoord = (x: number): number => Math.floor(x / CHUNK_SIZE);
+export const localCoord = (x: number): number => ((x % CHUNK_SIZE) + CHUNK_SIZE) % CHUNK_SIZE;
+export const voxelIndex = (x: number, y: number, z: number): number => x + CHUNK_SIZE * (z + CHUNK_SIZE * y);
+export const padIndex = (x: number, y: number, z: number): number => x + 1 + PAD_SIZE * (z + 1 + PAD_SIZE * (y + 1));

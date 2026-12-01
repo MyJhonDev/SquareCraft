@@ -1,0 +1,24 @@
+import { escapeHTML as h } from '../utils/math';
+import { MultiplayerClient } from './client';
+import { normalizeRoomCode,resolveRoomCode } from './invite';
+
+export interface MultiplayerPanelHandlers {back:()=>void;join:(client:MultiplayerClient)=>Promise<void>}
+const remembered=()=>{try{return JSON.parse(localStorage.getItem('fronteira-multiplayer-form')??'{}')as Record<string,string>;}catch{return{};}};
+export function mountMultiplayerPanel(root:HTMLElement,handlers:MultiplayerPanelHandlers):void{
+  const saved=remembered(),origin=location.origin.replace(/\/$/,''),install=`curl -fsSL ${origin}/multiplayer-server/install.sh | sh -s -- ${origin}`;
+  root.innerHTML=`<section class="panel mp-panel" aria-label="Multiplayer"><header class="mp-panel-header"><button type="button" class="mp-back" id="mp-back" aria-label="Voltar">←</button><div><span>MULTIPLAYER</span><h2>Jogar com amigos</h2></div></header><div class="mp-switch" role="tablist"><button type="button" class="active" id="mp-join-tab">Entrar em uma sala</button><button type="button" id="mp-host-tab">Hospedar mundo</button></div><div id="mp-join-view"><form id="multiplayer-form" class="mp-form"><p class="mp-form-hint">Conexão direta por código</p><div class="mp-fields"><label>Código da sala<input name="roomCode" type="text" inputmode="text" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" maxlength="6" placeholder="ABCDEF" value="${h(saved.roomCode??'')}" required></label><label>Seu nome<input name="name" type="text" autocomplete="nickname" maxlength="24" placeholder="Nome no mundo" value="${h(saved.name??'')}" required></label></div><button class="mp-submit" type="submit">Entrar no mundo</button><div id="mp-status" class="mp-status" role="status" aria-live="polite"></div></form></div><div id="mp-host-view" hidden><div class="mp-terminal-guide"><p>Deixe o terminal aberto no aparelho que hospedará o mundo.</p><ol><li><strong>Prepare uma vez</strong><div class="mp-command"><code>pkg install nodejs curl -y</code><button type="button" data-copy="pkg install nodejs curl -y">Copiar</button></div></li><li><strong>Inicie o servidor</strong><div class="mp-command"><code>${h(install)}</code><button type="button" data-copy="${h(install)}">Copiar</button></div></li><li><strong>Compartilhe as 6 letras</strong><p>Sem abrir portas e sem instalar túnel separado.</p></li></ol></div></div></section>`;
+  const form=root.querySelector<HTMLFormElement>('#multiplayer-form')!,status=root.querySelector<HTMLElement>('#mp-status')!,submit=form.querySelector<HTMLButtonElement>('button[type=submit]')!,joinTab=root.querySelector<HTMLButtonElement>('#mp-join-tab')!,hostTab=root.querySelector<HTMLButtonElement>('#mp-host-tab')!,joinView=root.querySelector<HTMLElement>('#mp-join-view')!,hostView=root.querySelector<HTMLElement>('#mp-host-view')!,codeInput=form.elements.namedItem('roomCode')as HTMLInputElement;
+  const show=(host:boolean)=>{joinTab.classList.toggle('active',!host);hostTab.classList.toggle('active',host);joinView.hidden=host;hostView.hidden=!host;};
+  const showError=(message:string)=>{status.className='mp-status active error';status.textContent=message;};
+  root.querySelector<HTMLButtonElement>('#mp-back')!.addEventListener('click',handlers.back);joinTab.addEventListener('click',()=>show(false));hostTab.addEventListener('click',()=>show(true));
+  codeInput.addEventListener('input',()=>{codeInput.value=normalizeRoomCode(codeInput.value);});
+  form.addEventListener('submit',async event=>{
+    event.preventDefault();const data=new FormData(form),roomCode=normalizeRoomCode(String(data.get('roomCode')??'')),name=String(data.get('name')??'').trim();
+    if(roomCode.length!==6){showError('Digite as 6 letras da sala.');return;}if(name.length<2){showError('Use um nome com pelo menos 2 caracteres.');return;}
+    submit.disabled=true;form.setAttribute('aria-busy','true');status.className='mp-status active';status.textContent='Localizando a sala…';
+    try{
+      const invite=await resolveRoomCode(roomCode);status.textContent='Conectando ao mundo…';const client=new MultiplayerClient({server:invite.server,inviteCode:invite.code,name});client.onStatus=(_,message)=>{status.textContent=message;};await client.connect();localStorage.setItem('fronteira-multiplayer-form',JSON.stringify({roomCode,name}));status.textContent='Preparando o mundo…';await handlers.join(client);
+    }catch(error){showError(error instanceof Error?error.message:'Não foi possível entrar.');submit.disabled=false;form.removeAttribute('aria-busy');}
+  });
+  for(const button of root.querySelectorAll<HTMLButtonElement>('[data-copy]'))button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(button.dataset.copy??'');const old=button.textContent;button.textContent='Copiado';setTimeout(()=>button.textContent=old,1200);}catch{showError('Selecione o comando e copie manualmente.');}});
+}

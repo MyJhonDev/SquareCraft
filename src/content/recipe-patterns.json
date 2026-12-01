@@ -1,0 +1,389 @@
+{
+  "oak-planks": [
+    "A"
+  ],
+  "birch-planks": [
+    "A"
+  ],
+  "spruce-planks": [
+    "A"
+  ],
+  "cherry-planks": [
+    "A"
+  ],
+  "oak-sticks": [
+    "A",
+    "A"
+  ],
+  "birch-sticks": [
+    "A",
+    "A"
+  ],
+  "spruce-sticks": [
+    "A",
+    "A"
+  ],
+  "cherry-sticks": [
+    "A",
+    "A"
+  ],
+  "oak-bench": [
+    "AA",
+    "AA"
+  ],
+  "birch-bench": [
+    "AA",
+    "AA"
+  ],
+  "spruce-bench": [
+    "AA",
+    "AA"
+  ],
+  "cherry-bench": [
+    "AA",
+    "AA"
+  ],
+  "oak-pick": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "birch-pick": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "spruce-pick": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "cherry-pick": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "stone-pick": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "iron-pick": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "diamond-pick": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "torch": [
+    "A",
+    "B"
+  ],
+  "bricks": [
+    "AA",
+    "AA"
+  ],
+  "stone-bricks": [
+    "AA",
+    "AA"
+  ],
+  "sandstone": [
+    "AA",
+    "AA"
+  ],
+  "bread": [
+    "AAA"
+  ],
+  "chest": [
+    "AAA",
+    "A A",
+    "AAA"
+  ],
+  "barrel": [
+    "ABA",
+    "A A",
+    "ABA"
+  ],
+  "bed": [
+    "AAA",
+    "BBB"
+  ],
+  "furnace": [
+    "AAA",
+    "A A",
+    "AAA"
+  ],
+  "tool-119": [
+    "AA",
+    "AB",
+    " B"
+  ],
+  "tool-120": [
+    "A",
+    "B",
+    "B"
+  ],
+  "tool-121": [
+    "A",
+    "A",
+    "B"
+  ],
+  "tool-122": [
+    "AA",
+    "AB",
+    " B"
+  ],
+  "tool-123": [
+    "A",
+    "B",
+    "B"
+  ],
+  "tool-124": [
+    "A",
+    "A",
+    "B"
+  ],
+  "tool-125": [
+    "AA",
+    "AB",
+    " B"
+  ],
+  "tool-126": [
+    "A",
+    "B",
+    "B"
+  ],
+  "tool-127": [
+    "A",
+    "A",
+    "B"
+  ],
+  "tool-128": [
+    "AA",
+    "AB",
+    " B"
+  ],
+  "tool-129": [
+    "A",
+    "B",
+    "B"
+  ],
+  "tool-130": [
+    "A",
+    "A",
+    "B"
+  ],
+  "tool-132": [
+    "AAA",
+    " B ",
+    " B "
+  ],
+  "tool-133": [
+    "AA",
+    "AB",
+    " B"
+  ],
+  "tool-134": [
+    "A",
+    "B",
+    "B"
+  ],
+  "tool-135": [
+    "A",
+    "A",
+    "B"
+  ],
+  "tool-136": [
+    " A",
+    "A "
+  ],
+  "shield": [
+    "ABA",
+    "AAA",
+    " A "
+  ],
+  "bow": [
+    " AB",
+    "A B",
+    " AB"
+  ],
+  "bow-feather": [
+    " AB",
+    "A B",
+    " AB"
+  ],
+  "arrow": [
+    "A",
+    "B",
+    "C"
+  ],
+  "bucket": [
+    "A A",
+    " A "
+  ],
+  "iron-block": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "iron-from-block": [
+    "A"
+  ],
+  "bone-meal": [
+    "A"
+  ],
+  "wheat-seeds-from-wheat": [
+    "A"
+  ],
+  "tnt": [
+    "ABA",
+    "BAB",
+    "ABA"
+  ],
+  "oak-door": [
+    "AA",
+    "AA",
+    "AA"
+  ],
+  "oak-trapdoor": [
+    "AAA",
+    "AAA"
+  ],
+  "oak-slab": [
+    "AAA"
+  ],
+  "cobble-slab": [
+    "AAA"
+  ],
+  "stone-brick-slab": [
+    "AAA"
+  ],
+  "oak-stairs": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "cobble-stairs": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "stone-brick-stairs": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "oak-fence": [
+    "ABA",
+    "ABA"
+  ],
+  "oak-fence-gate": [
+    "ABA",
+    "ABA"
+  ],
+  "ladder": [
+    "A A",
+    "AAA",
+    "A A"
+  ],
+  "wooden-hoe": [
+    "AA",
+    " B",
+    " B"
+  ],
+  "stone-hoe": [
+    "AA",
+    " B",
+    " B"
+  ],
+  "iron-hoe": [
+    "AA",
+    " B",
+    " B"
+  ],
+  "golden-hoe": [
+    "AA",
+    " B",
+    " B"
+  ],
+  "diamond-hoe": [
+    "AA",
+    " B",
+    " B"
+  ],
+  "leather-helmet": [
+    "AAA",
+    "A A"
+  ],
+  "leather-chestplate": [
+    "A A",
+    "AAA",
+    "AAA"
+  ],
+  "leather-leggings": [
+    "AAA",
+    "A A",
+    "A A"
+  ],
+  "leather-boots": [
+    "A A",
+    "A A"
+  ],
+  "iron-helmet": [
+    "AAA",
+    "A A"
+  ],
+  "iron-chestplate": [
+    "A A",
+    "AAA",
+    "AAA"
+  ],
+  "iron-leggings": [
+    "AAA",
+    "A A",
+    "A A"
+  ],
+  "iron-boots": [
+    "A A",
+    "A A"
+  ],
+  "golden-helmet": [
+    "AAA",
+    "A A"
+  ],
+  "golden-chestplate": [
+    "A A",
+    "AAA",
+    "AAA"
+  ],
+  "golden-leggings": [
+    "AAA",
+    "A A",
+    "A A"
+  ],
+  "golden-boots": [
+    "A A",
+    "A A"
+  ],
+  "diamond-helmet": [
+    "AAA",
+    "A A"
+  ],
+  "diamond-chestplate": [
+    "A A",
+    "AAA",
+    "AAA"
+  ],
+  "diamond-leggings": [
+    "AAA",
+    "A A",
+    "A A"
+  ],
+  "diamond-boots": [
+    "A A",
+    "A A"
+  ]
+}

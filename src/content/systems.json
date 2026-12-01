@@ -1,0 +1,880 @@
+{
+  "blocks": {
+    "grass": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "grass",
+      "footstepSoundType": "grass"
+    },
+    "dirt": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "dirt",
+      "footstepSoundType": "dirt"
+    },
+    "sand": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "sand",
+      "footstepSoundType": "sand"
+    },
+    "redSand": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "sand",
+      "footstepSoundType": "sand"
+    },
+    "gravel": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "gravel",
+      "footstepSoundType": "gravel",
+      "drops": [
+        {
+          "item": 5,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "item": 118,
+          "amount": 1,
+          "chance": 0.15
+        }
+      ]
+    },
+    "clay": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "dirt",
+      "footstepSoundType": "dirt"
+    },
+    "snow": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "snow",
+      "footstepSoundType": "snow"
+    },
+    "moss": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "grass",
+      "footstepSoundType": "grass"
+    },
+    "stone": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "cobble": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "stoneBricks": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "mossyCobble": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "granite": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "diorite": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "andesite": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "coalOre": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "ironOre": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 2,
+      "requiresToolForDrop": true
+    },
+    "copperOre": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 2,
+      "requiresToolForDrop": true
+    },
+    "diamondOre": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 3,
+      "requiresToolForDrop": true
+    },
+    "obsidian": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 4,
+      "requiresToolForDrop": true
+    },
+    "oakLog": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.4,
+      "fireSpreadChance": 0.25,
+      "burnTime": 18,
+      "fuelTime": 15,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "birchLog": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.4,
+      "fireSpreadChance": 0.25,
+      "burnTime": 18,
+      "fuelTime": 15,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "spruceLog": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.4,
+      "fireSpreadChance": 0.25,
+      "burnTime": 18,
+      "fuelTime": 15,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "cherryLog": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.4,
+      "fireSpreadChance": 0.25,
+      "burnTime": 18,
+      "fuelTime": 15,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "oakPlanks": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.55,
+      "fireSpreadChance": 0.3,
+      "burnTime": 12,
+      "fuelTime": 15,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "birchPlanks": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.55,
+      "fireSpreadChance": 0.3,
+      "burnTime": 12,
+      "fuelTime": 15,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "sprucePlanks": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.55,
+      "fireSpreadChance": 0.3,
+      "burnTime": 12,
+      "fuelTime": 15,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "cherryPlanks": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.55,
+      "fireSpreadChance": 0.3,
+      "burnTime": 12,
+      "fuelTime": 15,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "oakLeaves": {
+      "preferredTool": "shears",
+      "lightOpacity": 1,
+      "flammable": true,
+      "flammability": 0.8,
+      "fireSpreadChance": 0.45,
+      "burnTime": 5
+    },
+    "birchLeaves": {
+      "preferredTool": "shears",
+      "lightOpacity": 1,
+      "flammable": true,
+      "flammability": 0.8,
+      "fireSpreadChance": 0.45,
+      "burnTime": 5
+    },
+    "spruceLeaves": {
+      "preferredTool": "shears",
+      "lightOpacity": 1,
+      "flammable": true,
+      "flammability": 0.8,
+      "fireSpreadChance": 0.45,
+      "burnTime": 5
+    },
+    "cherryLeaves": {
+      "preferredTool": "shears",
+      "lightOpacity": 1,
+      "flammable": true,
+      "flammability": 0.8,
+      "fireSpreadChance": 0.45,
+      "burnTime": 5
+    },
+    "bookshelf": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.6,
+      "fireSpreadChance": 0.3,
+      "burnTime": 12,
+      "fuelTime": 20,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "workbench": {
+      "preferredTool": "axe",
+      "flammable": true,
+      "flammability": 0.5,
+      "fireSpreadChance": 0.25,
+      "burnTime": 20,
+      "fuelTime": 20,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "water": {
+      "lightOpacity": 2,
+      "canSupportFire": false
+    },
+    "lava": {
+      "lightEmission": 15,
+      "lightOpacity": 2,
+      "canSupportFire": false
+    },
+    "glowstone": {
+      "lightEmission": 15,
+      "preferredTool": "pickaxe"
+    },
+    "torch": {
+      "lightEmission": 14,
+      "canSupportFire": false
+    },
+    "cactus": {
+      "lightOpacity": 1,
+      "canSupportFire": false
+    },
+    "chest": {
+      "shape": "chest",
+      "container": "chest",
+      "bounds": [
+        0.0625,
+        0,
+        0.0625,
+        0.9375,
+        0.875,
+        0.9375
+      ],
+      "preferredTool": "axe",
+      "canSupportTorch": false,
+      "flammable": true,
+      "flammability": 0.5,
+      "fireSpreadChance": 0.25,
+      "burnTime": 20,
+      "fuelTime": 20,
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "furnace": {
+      "container": "furnace",
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "furnaceLit": {
+      "container": "furnace",
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true,
+      "lightEmission": 13,
+      "creativeVisible": false
+    },
+    "fire": {
+      "requiresSupport": false,
+      "replaceable": true,
+      "lightEmission": 15,
+      "canSupportFire": false,
+      "creativeVisible": false
+    },
+    "netherrack": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "netherBricks": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "redNetherBricks": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "crackedNetherBricks": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "basalt": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "blackstone": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "polishedBlackstoneBricks": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "crackedBlackstoneBricks": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "soulSand": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "sand",
+      "footstepSoundType": "sand"
+    },
+    "netherPortal": {
+      "creativeVisible": false,
+      "lightEmission": 10,
+      "canSupportFire": false
+    },
+    "crimsonNylium": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "warpedNylium": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "soulSoil": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "sand",
+      "footstepSoundType": "sand"
+    },
+    "crimsonStem": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "warpedStem": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "crimsonRoots": {
+      "preferredTool": "sword",
+      "lightOpacity": 0,
+      "canSupportFire": false
+    },
+    "warpedRoots": {
+      "preferredTool": "sword",
+      "lightOpacity": 0,
+      "canSupportFire": false
+    },
+    "crimsonFungus": {
+      "preferredTool": "sword",
+      "lightOpacity": 0,
+      "canSupportFire": false
+    },
+    "warpedFungus": {
+      "preferredTool": "sword",
+      "lightOpacity": 0,
+      "canSupportFire": false
+    },
+    "netherWartBlock": {
+      "preferredTool": "axe",
+      "lightOpacity": 1
+    },
+    "warpedWartBlock": {
+      "preferredTool": "axe",
+      "lightOpacity": 1
+    },
+    "shroomlight": {
+      "preferredTool": "axe",
+      "lightEmission": 15
+    },
+    "bed": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "lightOpacity": 0,
+      "flammable": true,
+      "flammability": 0.5,
+      "fireSpreadChance": 0.25,
+      "burnTime": 15
+    },
+    "bedHead": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "lightOpacity": 0,
+      "flammable": true,
+      "flammability": 0.5,
+      "fireSpreadChance": 0.25,
+      "burnTime": 15,
+      "creativeVisible": false
+    },
+    "whiteWool": {
+      "preferredTool": "sword",
+      "soundMaterialType": "grass",
+      "footstepSoundType": "grass",
+      "flammable": true,
+      "flammability": 0.7,
+      "fireSpreadChance": 0.4,
+      "burnTime": 8
+    },
+    "redWool": {
+      "preferredTool": "sword",
+      "soundMaterialType": "grass",
+      "footstepSoundType": "grass",
+      "flammable": true,
+      "flammability": 0.7,
+      "fireSpreadChance": 0.4,
+      "burnTime": 8
+    },
+    "yellowWool": {
+      "preferredTool": "sword",
+      "soundMaterialType": "grass",
+      "footstepSoundType": "grass",
+      "flammable": true,
+      "flammability": 0.7,
+      "fireSpreadChance": 0.4,
+      "burnTime": 8
+    },
+    "blueWool": {
+      "preferredTool": "sword",
+      "soundMaterialType": "grass",
+      "footstepSoundType": "grass",
+      "flammable": true,
+      "flammability": 0.7,
+      "fireSpreadChance": 0.4,
+      "burnTime": 8
+    },
+    "barrel": {
+      "container": "chest",
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "flammable": true,
+      "flammability": 0.5,
+      "fireSpreadChance": 0.25,
+      "burnTime": 20,
+      "fuelTime": 20
+    },
+    "hayBlock": {
+      "preferredTool": "sword",
+      "soundMaterialType": "grass",
+      "footstepSoundType": "grass",
+      "flammable": true,
+      "flammability": 0.75,
+      "fireSpreadChance": 0.4,
+      "burnTime": 12
+    },
+    "crackedStoneBricks": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "mossyStoneBricks": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "chiseledStoneBricks": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true
+    },
+    "cobweb": {
+      "preferredTool": "sword",
+      "lightOpacity": 0,
+      "soundMaterialType": "grass",
+      "footstepSoundType": "grass"
+    },
+    "yellowStainedGlass": {
+      "lightOpacity": 1,
+      "canSupportFire": false
+    },
+    "blueStainedGlass": {
+      "lightOpacity": 1,
+      "canSupportFire": false
+    },
+    "farmland": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "dirt",
+      "footstepSoundType": "dirt",
+      "lightOpacity": 2
+    },
+    "farmlandMoist": {
+      "preferredTool": "shovel",
+      "soundMaterialType": "dirt",
+      "footstepSoundType": "dirt",
+      "lightOpacity": 2
+    },
+    "oakDoor": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "fuelTime": 10
+    },
+    "oakDoorTop": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood"
+    },
+    "oakTrapdoor": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "fuelTime": 15
+    },
+    "oakSlab": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "flammable": true,
+      "flammability": 0.5,
+      "fireSpreadChance": 0.3,
+      "burnTime": 16,
+      "fuelTime": 8
+    },
+    "cobbleSlab": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true,
+      "soundMaterialType": "stone",
+      "footstepSoundType": "stone"
+    },
+    "stoneBrickSlab": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true,
+      "soundMaterialType": "stone",
+      "footstepSoundType": "stone"
+    },
+    "oakStairs": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "flammable": true,
+      "flammability": 0.5,
+      "fireSpreadChance": 0.3,
+      "burnTime": 18,
+      "fuelTime": 15
+    },
+    "cobbleStairs": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true,
+      "soundMaterialType": "stone",
+      "footstepSoundType": "stone"
+    },
+    "stoneBrickStairs": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 1,
+      "requiresToolForDrop": true,
+      "soundMaterialType": "stone",
+      "footstepSoundType": "stone"
+    },
+    "oakFence": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "flammable": true,
+      "flammability": 0.5,
+      "fireSpreadChance": 0.3,
+      "burnTime": 18,
+      "fuelTime": 15
+    },
+    "oakFenceGate": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "flammable": true,
+      "flammability": 0.5,
+      "fireSpreadChance": 0.3,
+      "burnTime": 18,
+      "fuelTime": 15
+    },
+    "ladder": {
+      "preferredTool": "axe",
+      "soundMaterialType": "wood",
+      "footstepSoundType": "wood",
+      "fuelTime": 15
+    },
+    "tnt": {
+      "soundMaterialType": "grass",
+      "footstepSoundType": "grass",
+      "flammable": true,
+      "flammability": 1,
+      "fireSpreadChance": 0.6,
+      "burnTime": 2
+    },
+    "emeraldOre": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 3,
+      "requiresToolForDrop": true,
+      "soundMaterialType": "stone",
+      "footstepSoundType": "stone"
+    },
+    "ironBlock": {
+      "preferredTool": "pickaxe",
+      "requiredToolTier": 2,
+      "requiresToolForDrop": true,
+      "soundMaterialType": "stone",
+      "footstepSoundType": "stone"
+    }
+  },
+  "items": {
+    "coal": {
+      "fuelTime": 80
+    },
+    "stick": {
+      "fuelTime": 5
+    },
+    "woodPick": {
+      "fuelTime": 10
+    },
+    "woodenaxe": {
+      "fuelTime": 10
+    },
+    "woodenshovel": {
+      "fuelTime": 10
+    },
+    "woodensword": {
+      "fuelTime": 10
+    },
+    "lavaBucket": {
+      "fuelTime": 1000,
+      "fuelRemainder": 279
+    },
+    "woodenHoe": {
+      "fuelTime": 10
+    },
+    "bow": {
+      "fuelTime": 15
+    },
+    "shield": {
+      "offhand": true
+    },
+    "leatherHelmet": {
+      "armor": {
+        "slot": "helmet",
+        "defense": 1,
+        "material": "leather"
+      }
+    },
+    "leatherChestplate": {
+      "armor": {
+        "slot": "chestplate",
+        "defense": 3,
+        "material": "leather"
+      }
+    },
+    "leatherLeggings": {
+      "armor": {
+        "slot": "leggings",
+        "defense": 2,
+        "material": "leather"
+      }
+    },
+    "leatherBoots": {
+      "armor": {
+        "slot": "boots",
+        "defense": 1,
+        "material": "leather"
+      }
+    },
+    "ironHelmet": {
+      "armor": {
+        "slot": "helmet",
+        "defense": 2,
+        "material": "iron"
+      }
+    },
+    "ironChestplate": {
+      "armor": {
+        "slot": "chestplate",
+        "defense": 6,
+        "material": "iron"
+      }
+    },
+    "ironLeggings": {
+      "armor": {
+        "slot": "leggings",
+        "defense": 5,
+        "material": "iron"
+      }
+    },
+    "ironBoots": {
+      "armor": {
+        "slot": "boots",
+        "defense": 2,
+        "material": "iron"
+      }
+    },
+    "goldenHelmet": {
+      "armor": {
+        "slot": "helmet",
+        "defense": 2,
+        "material": "gold"
+      }
+    },
+    "goldenChestplate": {
+      "armor": {
+        "slot": "chestplate",
+        "defense": 5,
+        "material": "gold"
+      }
+    },
+    "goldenLeggings": {
+      "armor": {
+        "slot": "leggings",
+        "defense": 3,
+        "material": "gold"
+      }
+    },
+    "goldenBoots": {
+      "armor": {
+        "slot": "boots",
+        "defense": 1,
+        "material": "gold"
+      }
+    },
+    "diamondHelmet": {
+      "armor": {
+        "slot": "helmet",
+        "defense": 3,
+        "material": "diamond"
+      }
+    },
+    "diamondChestplate": {
+      "armor": {
+        "slot": "chestplate",
+        "defense": 8,
+        "material": "diamond"
+      }
+    },
+    "diamondLeggings": {
+      "armor": {
+        "slot": "leggings",
+        "defense": 6,
+        "material": "diamond"
+      }
+    },
+    "diamondBoots": {
+      "armor": {
+        "slot": "boots",
+        "defense": 3,
+        "material": "diamond"
+      }
+    }
+  },
+  "smelting": [
+    {
+      "input": 104,
+      "output": 106,
+      "amount": 1,
+      "cookTime": 8
+    },
+    {
+      "input": 105,
+      "output": 116,
+      "amount": 1,
+      "cookTime": 8
+    },
+    {
+      "input": 4,
+      "output": 23,
+      "amount": 1,
+      "cookTime": 7
+    },
+    {
+      "input": 43,
+      "output": 23,
+      "amount": 1,
+      "cookTime": 7
+    },
+    {
+      "input": 114,
+      "output": 115,
+      "amount": 1,
+      "cookTime": 6
+    },
+    {
+      "input": 38,
+      "output": 39,
+      "amount": 1,
+      "cookTime": 8
+    },
+    {
+      "input": 24,
+      "output": 3,
+      "amount": 1,
+      "cookTime": 7
+    },
+    {
+      "input": 300,
+      "output": 301,
+      "amount": 1,
+      "cookTime": 7
+    },
+    {
+      "input": 302,
+      "output": 303,
+      "amount": 1,
+      "cookTime": 7
+    },
+    {
+      "input": 304,
+      "output": 305,
+      "amount": 1,
+      "cookTime": 7
+    },
+    {
+      "input": 306,
+      "output": 307,
+      "amount": 1,
+      "cookTime": 7
+    },
+    {
+      "input": 308,
+      "output": 309,
+      "amount": 1,
+      "cookTime": 7
+    },
+    {
+      "input": 289,
+      "output": 290,
+      "amount": 1,
+      "cookTime": 7
+    },
+    {
+      "input": 170,
+      "output": 294,
+      "amount": 1,
+      "cookTime": 8
+    }
+  ]
+}

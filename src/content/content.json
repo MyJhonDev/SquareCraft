@@ -1,0 +1,6125 @@
+{
+  "blocks": [
+    {
+      "id": 1,
+      "key": "grass",
+      "name": "Grama",
+      "textures": {
+        "top": "grass_block_top",
+        "bottom": "dirt",
+        "side": "grass_block_side"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.6,
+      "drops": [
+        {
+          "item": 2,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": "grassTop",
+      "emissive": 0
+    },
+    {
+      "id": 2,
+      "key": "dirt",
+      "name": "Terra",
+      "textures": {
+        "all": "dirt"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.35,
+      "drops": [
+        {
+          "item": 2,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 3,
+      "key": "stone",
+      "name": "Pedra",
+      "textures": {
+        "all": "stone"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.35,
+      "drops": [
+        {
+          "item": 24,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 4,
+      "key": "sand",
+      "name": "Areia",
+      "textures": {
+        "all": "sand"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.3,
+      "drops": [
+        {
+          "item": 4,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 5,
+      "key": "gravel",
+      "name": "Cascalho",
+      "textures": {
+        "all": "gravel"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.4,
+      "drops": [
+        {
+          "item": 5,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 6,
+      "key": "oakLog",
+      "name": "Tronco de carvalho",
+      "textures": {
+        "top": "oak_log_top",
+        "bottom": "oak_log_top",
+        "side": "oak_log"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.15,
+      "drops": [
+        {
+          "item": 6,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "wood",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 7,
+      "key": "oakLeaves",
+      "name": "Folhas de carvalho",
+      "textures": {
+        "all": "oak_leaves"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.2,
+      "drops": [
+        {
+          "item": 100,
+          "amount": 1,
+          "chance": 0.05
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": "foliage",
+      "emissive": 0
+    },
+    {
+      "id": 8,
+      "key": "oakPlanks",
+      "name": "Tábuas de carvalho",
+      "textures": {
+        "all": "oak_planks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.8,
+      "drops": [
+        {
+          "item": 8,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 9,
+      "key": "water",
+      "name": "Água",
+      "textures": {
+        "all": "water_still"
+      },
+      "render": "blend",
+      "solid": false,
+      "collidable": false,
+      "breakable": false,
+      "hardness": 0,
+      "drops": [],
+      "stackSize": 64,
+      "category": "fluid",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 10,
+      "key": "bedrock",
+      "name": "Rocha matriz",
+      "textures": {
+        "all": "bedrock"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": false,
+      "hardness": 0,
+      "drops": [
+        {
+          "item": 10,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 11,
+      "key": "coalOre",
+      "name": "Minério de carvão",
+      "textures": {
+        "all": "coal_ore"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.7,
+      "drops": [
+        {
+          "item": 103,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "ore",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 12,
+      "key": "ironOre",
+      "name": "Minério de ferro",
+      "textures": {
+        "all": "iron_ore"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 2,
+      "drops": [
+        {
+          "item": 104,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "ore",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 13,
+      "key": "copperOre",
+      "name": "Minério de cobre",
+      "textures": {
+        "all": "copper_ore"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.9,
+      "drops": [
+        {
+          "item": 105,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "ore",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 14,
+      "key": "diamondOre",
+      "name": "Minério de diamante",
+      "textures": {
+        "all": "diamond_ore"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 3,
+      "drops": [
+        {
+          "item": 107,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "ore",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 15,
+      "key": "birchLog",
+      "name": "Tronco de bétula",
+      "textures": {
+        "top": "birch_log_top",
+        "bottom": "birch_log_top",
+        "side": "birch_log"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.1,
+      "drops": [
+        {
+          "item": 15,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "wood",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 16,
+      "key": "birchLeaves",
+      "name": "Folhas de bétula",
+      "textures": {
+        "all": "birch_leaves"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.2,
+      "drops": [
+        {
+          "item": 100,
+          "amount": 1,
+          "chance": 0.05
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": "foliage",
+      "emissive": 0
+    },
+    {
+      "id": 17,
+      "key": "birchPlanks",
+      "name": "Tábuas de bétula",
+      "textures": {
+        "all": "birch_planks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.8,
+      "drops": [
+        {
+          "item": 17,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 18,
+      "key": "spruceLog",
+      "name": "Tronco de pinheiro",
+      "textures": {
+        "top": "spruce_log_top",
+        "bottom": "spruce_log_top",
+        "side": "spruce_log"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.1,
+      "drops": [
+        {
+          "item": 18,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "wood",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 19,
+      "key": "spruceLeaves",
+      "name": "Folhas de pinheiro",
+      "textures": {
+        "all": "spruce_leaves"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.2,
+      "drops": [
+        {
+          "item": 100,
+          "amount": 1,
+          "chance": 0.05
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": "foliage",
+      "emissive": 0
+    },
+    {
+      "id": 20,
+      "key": "sprucePlanks",
+      "name": "Tábuas de pinheiro",
+      "textures": {
+        "all": "spruce_planks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.8,
+      "drops": [
+        {
+          "item": 20,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 21,
+      "key": "snow",
+      "name": "Neve",
+      "textures": {
+        "all": "snow"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.25,
+      "drops": [
+        {
+          "item": 21,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 22,
+      "key": "ice",
+      "name": "Gelo",
+      "textures": {
+        "all": "ice"
+      },
+      "render": "blend",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.5,
+      "drops": [
+        {
+          "item": 22,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 23,
+      "key": "glass",
+      "name": "Vidro",
+      "textures": {
+        "all": "glass"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.4,
+      "drops": [
+        {
+          "item": 23,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 24,
+      "key": "cobble",
+      "name": "Pedregulho",
+      "textures": {
+        "all": "cobblestone"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.2,
+      "drops": [
+        {
+          "item": 24,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 25,
+      "key": "bricks",
+      "name": "Tijolos",
+      "textures": {
+        "all": "bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1,
+      "drops": [
+        {
+          "item": 25,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 26,
+      "key": "stoneBricks",
+      "name": "Tijolos de pedra",
+      "textures": {
+        "all": "stone_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.2,
+      "drops": [
+        {
+          "item": 26,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 27,
+      "key": "glowstone",
+      "name": "Pedra luminosa",
+      "textures": {
+        "all": "glowstone"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.6,
+      "drops": [
+        {
+          "item": 27,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0.9
+    },
+    {
+      "id": 28,
+      "key": "dandelion",
+      "name": "Dente-de-leão",
+      "textures": {
+        "all": "dandelion"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 28,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 29,
+      "key": "poppy",
+      "name": "Papoula",
+      "textures": {
+        "all": "poppy"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 29,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 30,
+      "key": "shortGrass",
+      "name": "Capim",
+      "textures": {
+        "all": "short_grass"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 30,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "item": 287,
+          "amount": 1,
+          "chance": 0.25
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": "grass",
+      "emissive": 0
+    },
+    {
+      "id": 31,
+      "key": "fern",
+      "name": "Samambaia",
+      "textures": {
+        "all": "fern"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 31,
+          "amount": 1,
+          "chance": 1
+        },
+        {
+          "item": 287,
+          "amount": 1,
+          "chance": 0.25
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": "foliage",
+      "emissive": 0
+    },
+    {
+      "id": 32,
+      "key": "cactus",
+      "name": "Cacto",
+      "textures": {
+        "top": "cactus_top",
+        "bottom": "cactus_bottom",
+        "side": "cactus_side"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.5,
+      "drops": [
+        {
+          "item": 32,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 33,
+      "key": "sandstone",
+      "name": "Arenito",
+      "textures": {
+        "top": "sandstone_top",
+        "bottom": "sandstone_bottom",
+        "side": "sandstone"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.9,
+      "drops": [
+        {
+          "item": 33,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 34,
+      "key": "mossyCobble",
+      "name": "Pedregulho musgoso",
+      "textures": {
+        "all": "mossy_cobblestone"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.1,
+      "drops": [
+        {
+          "item": 34,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 35,
+      "key": "granite",
+      "name": "Granito",
+      "textures": {
+        "all": "granite"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.1,
+      "drops": [
+        {
+          "item": 35,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 36,
+      "key": "andesite",
+      "name": "Andesito",
+      "textures": {
+        "all": "andesite"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.1,
+      "drops": [
+        {
+          "item": 36,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 37,
+      "key": "diorite",
+      "name": "Diorito",
+      "textures": {
+        "all": "diorite"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.1,
+      "drops": [
+        {
+          "item": 37,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 38,
+      "key": "clay",
+      "name": "Argila",
+      "textures": {
+        "all": "clay"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.35,
+      "drops": [
+        {
+          "item": 114,
+          "amount": 4,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 39,
+      "key": "terracotta",
+      "name": "Terracota",
+      "textures": {
+        "all": "terracotta"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.9,
+      "drops": [
+        {
+          "item": 39,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 40,
+      "key": "lava",
+      "name": "Lava",
+      "textures": {
+        "all": "lava_still"
+      },
+      "render": "blend",
+      "solid": false,
+      "collidable": false,
+      "breakable": false,
+      "hardness": 0,
+      "drops": [],
+      "stackSize": 64,
+      "category": "fluid",
+      "tint": null,
+      "emissive": 1
+    },
+    {
+      "id": 41,
+      "key": "obsidian",
+      "name": "Obsidiana",
+      "textures": {
+        "all": "obsidian"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 5,
+      "drops": [
+        {
+          "item": 41,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 42,
+      "key": "torch",
+      "name": "Tocha",
+      "textures": {
+        "all": "torch"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 42,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 1
+    },
+    {
+      "id": 43,
+      "key": "redSand",
+      "name": "Areia vermelha",
+      "textures": {
+        "all": "red_sand"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.3,
+      "drops": [
+        {
+          "item": 43,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 44,
+      "key": "wheatPlant",
+      "name": "Trigo silvestre",
+      "textures": {
+        "all": "wheat_stage7"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 108,
+          "amount": 2,
+          "chance": 1
+        },
+        {
+          "item": 287,
+          "amount": 2,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 45,
+      "key": "workbench",
+      "name": "Bancada de criação",
+      "textures": {
+        "top": "crafting_table_top",
+        "bottom": "oak_planks",
+        "front": "crafting_table_front",
+        "back": "crafting_table_front",
+        "left": "crafting_table_side",
+        "right": "crafting_table_side"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.9,
+      "drops": [
+        {
+          "item": 45,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 46,
+      "key": "cherryLog",
+      "name": "Tronco de cerejeira",
+      "textures": {
+        "top": "cherry_log_top",
+        "bottom": "cherry_log_top",
+        "side": "cherry_log"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.1,
+      "drops": [
+        {
+          "item": 46,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "wood",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 47,
+      "key": "cherryLeaves",
+      "name": "Folhas de cerejeira",
+      "textures": {
+        "all": "cherry_leaves"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.2,
+      "drops": [
+        {
+          "item": 100,
+          "amount": 1,
+          "chance": 0.05
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 48,
+      "key": "cherryPlanks",
+      "name": "Tábuas de cerejeira",
+      "textures": {
+        "all": "cherry_planks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.8,
+      "drops": [
+        {
+          "item": 48,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 49,
+      "key": "bookshelf",
+      "name": "Estante",
+      "textures": {
+        "top": "oak_planks",
+        "bottom": "oak_planks",
+        "side": "bookshelf"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.9,
+      "drops": [
+        {
+          "item": 49,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 50,
+      "key": "moss",
+      "name": "Musgo",
+      "textures": {
+        "all": "moss_block"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.3,
+      "drops": [
+        {
+          "item": 50,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 51,
+      "key": "chest",
+      "name": "Baú",
+      "textures": {
+        "all": "chest_normal"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.2,
+      "drops": [
+        {
+          "item": 51,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 52,
+      "key": "furnace",
+      "name": "Fornalha",
+      "textures": {
+        "top": "furnace_top",
+        "bottom": "furnace_top",
+        "side": "furnace_side",
+        "front": "furnace_front"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 2.1,
+      "drops": [
+        {
+          "item": 52,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 53,
+      "key": "furnaceLit",
+      "name": "Fornalha acesa",
+      "textures": {
+        "top": "furnace_top",
+        "bottom": "furnace_top",
+        "side": "furnace_side",
+        "front": "furnace_front_on"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 2.1,
+      "drops": [
+        {
+          "item": 52,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0.12
+    },
+    {
+      "id": 54,
+      "key": "fire",
+      "name": "Fogo",
+      "textures": {
+        "all": "fire_0"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0,
+      "drops": [],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 1
+    },
+    {
+      "id": 55,
+      "key": "netherrack",
+      "name": "Rocha do Nether",
+      "textures": {
+        "all": "netherrack"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 55,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 56,
+      "key": "netherBricks",
+      "name": "Tijolos do Nether",
+      "textures": {
+        "all": "nether_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 56,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 57,
+      "key": "redNetherBricks",
+      "name": "Tijolos vermelhos do Nether",
+      "textures": {
+        "all": "red_nether_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 57,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 59,
+      "key": "blackstone",
+      "name": "Pedra negra",
+      "textures": {
+        "all": "blackstone"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 59,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 60,
+      "key": "soulSand",
+      "name": "Areia das almas",
+      "textures": {
+        "all": "soul_sand"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 60,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 62,
+      "key": "crackedNetherBricks",
+      "name": "Tijolos gastos do Nether",
+      "textures": {
+        "all": "cracked_nether_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 62,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 63,
+      "key": "polishedBlackstoneBricks",
+      "name": "Tijolos de pedra negra",
+      "textures": {
+        "all": "polished_blackstone_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 63,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 64,
+      "key": "crackedBlackstoneBricks",
+      "name": "Tijolos gastos de pedra negra",
+      "textures": {
+        "all": "cracked_polished_blackstone_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 64,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 58,
+      "key": "basalt",
+      "name": "Basalto",
+      "textures": {
+        "top": "basalt_top",
+        "bottom": "basalt_top",
+        "side": "basalt_side"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.7,
+      "drops": [
+        {
+          "item": 58,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "rock",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 61,
+      "key": "netherPortal",
+      "name": "Portal do Nether",
+      "textures": {
+        "all": "nether_portal"
+      },
+      "render": "blend",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0,
+      "drops": [],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0.6
+    },
+    {
+      "id": 65,
+      "key": "crimsonNylium",
+      "name": "Nicélio carmesim",
+      "textures": {
+        "top": "crimson_nylium",
+        "bottom": "netherrack",
+        "side": "crimson_nylium_side"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.7,
+      "drops": [
+        {
+          "item": 65,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 66,
+      "key": "warpedNylium",
+      "name": "Nicélio distorcido",
+      "textures": {
+        "top": "warped_nylium",
+        "bottom": "netherrack",
+        "side": "warped_nylium_side"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.7,
+      "drops": [
+        {
+          "item": 66,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 67,
+      "key": "soulSoil",
+      "name": "Terra das almas",
+      "textures": {
+        "all": "soul_soil"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.5,
+      "drops": [
+        {
+          "item": 67,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 68,
+      "key": "crimsonStem",
+      "name": "Caule carmesim",
+      "textures": {
+        "top": "crimson_stem_top",
+        "bottom": "crimson_stem_top",
+        "side": "crimson_stem"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.2,
+      "drops": [
+        {
+          "item": 68,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "wood",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 69,
+      "key": "warpedStem",
+      "name": "Caule distorcido",
+      "textures": {
+        "top": "warped_stem_top",
+        "bottom": "warped_stem_top",
+        "side": "warped_stem"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.2,
+      "drops": [
+        {
+          "item": 69,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "wood",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 70,
+      "key": "crimsonRoots",
+      "name": "Raízes carmesim",
+      "textures": {
+        "all": "crimson_roots"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 70,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 71,
+      "key": "warpedRoots",
+      "name": "Raízes distorcidas",
+      "textures": {
+        "all": "warped_roots"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 71,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 72,
+      "key": "crimsonFungus",
+      "name": "Fungo carmesim",
+      "textures": {
+        "all": "crimson_fungus"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 72,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 73,
+      "key": "warpedFungus",
+      "name": "Fungo distorcido",
+      "textures": {
+        "all": "warped_fungus"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 73,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 74,
+      "key": "netherWartBlock",
+      "name": "Bloco de verruga do Nether",
+      "textures": {
+        "all": "nether_wart_block"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.6,
+      "drops": [
+        {
+          "item": 74,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 75,
+      "key": "warpedWartBlock",
+      "name": "Bloco de verruga distorcida",
+      "textures": {
+        "all": "warped_wart_block"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.6,
+      "drops": [
+        {
+          "item": 75,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 76,
+      "key": "shroomlight",
+      "name": "Cogumeluz",
+      "textures": {
+        "all": "shroomlight"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.6,
+      "drops": [
+        {
+          "item": 76,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 1
+    },
+    {
+      "id": 77,
+      "key": "bed",
+      "name": "Cama",
+      "textures": {
+        "all": "entity_bed_red"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.4,
+      "drops": [
+        {
+          "item": 77,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 78,
+      "key": "bedHead",
+      "name": "Cabeceira de cama",
+      "textures": {
+        "all": "entity_bed_red"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.4,
+      "drops": [],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 79,
+      "key": "whiteWool",
+      "name": "Lã branca",
+      "textures": {
+        "all": "white_wool"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.5,
+      "drops": [
+        {
+          "item": 79,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 80,
+      "key": "redWool",
+      "name": "Lã vermelha",
+      "textures": {
+        "all": "red_wool"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.5,
+      "drops": [
+        {
+          "item": 80,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 81,
+      "key": "yellowWool",
+      "name": "Lã amarela",
+      "textures": {
+        "all": "yellow_wool"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.5,
+      "drops": [
+        {
+          "item": 81,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 82,
+      "key": "blueWool",
+      "name": "Lã azul",
+      "textures": {
+        "all": "blue_wool"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.5,
+      "drops": [
+        {
+          "item": 82,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 83,
+      "key": "barrel",
+      "name": "Barril",
+      "textures": {
+        "top": "barrel_top",
+        "bottom": "barrel_bottom",
+        "side": "barrel_side"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.1,
+      "drops": [
+        {
+          "item": 83,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 84,
+      "key": "hayBlock",
+      "name": "Fardo de feno",
+      "textures": {
+        "top": "hay_block_top",
+        "bottom": "hay_block_top",
+        "side": "hay_block_side"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.5,
+      "drops": [
+        {
+          "item": 84,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 85,
+      "key": "crackedStoneBricks",
+      "name": "Tijolos de pedra rachados",
+      "textures": {
+        "all": "cracked_stone_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.2,
+      "drops": [
+        {
+          "item": 85,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 86,
+      "key": "mossyStoneBricks",
+      "name": "Tijolos de pedra musgosos",
+      "textures": {
+        "all": "mossy_stone_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.2,
+      "drops": [
+        {
+          "item": 86,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 87,
+      "key": "chiseledStoneBricks",
+      "name": "Tijolos de pedra talhados",
+      "textures": {
+        "all": "chiseled_stone_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.2,
+      "drops": [
+        {
+          "item": 87,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 88,
+      "key": "cobweb",
+      "name": "Teia de aranha",
+      "textures": {
+        "all": "cobweb"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.4,
+      "drops": [],
+      "stackSize": 64,
+      "category": "nature",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 89,
+      "key": "yellowStainedGlass",
+      "name": "Vitral dourado",
+      "textures": {
+        "all": "yellow_stained_glass"
+      },
+      "render": "blend",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.4,
+      "drops": [
+        {
+          "item": 89,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 90,
+      "key": "blueStainedGlass",
+      "name": "Vitral azul",
+      "textures": {
+        "all": "blue_stained_glass"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.4,
+      "drops": [
+        {
+          "item": 90,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 140,
+      "key": "farmland",
+      "name": "Terra arada",
+      "textures": {
+        "top": "farmland",
+        "bottom": "dirt",
+        "side": "dirt"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.6,
+      "drops": [
+        {
+          "item": 2,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "soil",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 141,
+      "key": "farmlandMoist",
+      "name": "Terra arada úmida",
+      "textures": {
+        "top": "farmland_moist",
+        "bottom": "dirt",
+        "side": "dirt"
+      },
+      "render": "cutout",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.6,
+      "drops": [
+        {
+          "item": 2,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "soil",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 142,
+      "key": "wheatStage0",
+      "name": "Plantação de trigo",
+      "textures": {
+        "all": "wheat_stage0"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 287,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 143,
+      "key": "wheatStage1",
+      "name": "Plantação de trigo",
+      "textures": {
+        "all": "wheat_stage1"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 287,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 144,
+      "key": "wheatStage2",
+      "name": "Plantação de trigo",
+      "textures": {
+        "all": "wheat_stage2"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 287,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 145,
+      "key": "wheatStage3",
+      "name": "Plantação de trigo",
+      "textures": {
+        "all": "wheat_stage3"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 287,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 146,
+      "key": "wheatStage4",
+      "name": "Plantação de trigo",
+      "textures": {
+        "all": "wheat_stage4"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 287,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 147,
+      "key": "wheatStage5",
+      "name": "Plantação de trigo",
+      "textures": {
+        "all": "wheat_stage5"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 287,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 148,
+      "key": "wheatStage6",
+      "name": "Plantação de trigo",
+      "textures": {
+        "all": "wheat_stage6"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 287,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 149,
+      "key": "carrotsStage0",
+      "name": "Plantação de cenoura",
+      "textures": {
+        "all": "carrots_stage0"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 288,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 150,
+      "key": "carrotsStage1",
+      "name": "Plantação de cenoura",
+      "textures": {
+        "all": "carrots_stage1"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 288,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 151,
+      "key": "carrotsStage2",
+      "name": "Plantação de cenoura",
+      "textures": {
+        "all": "carrots_stage2"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 288,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 152,
+      "key": "carrotsStage3",
+      "name": "Cenouras maduras",
+      "textures": {
+        "all": "carrots_stage3"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 288,
+          "amount": 3,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 153,
+      "key": "potatoesStage0",
+      "name": "Plantação de batata",
+      "textures": {
+        "all": "potatoes_stage0"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 289,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 154,
+      "key": "potatoesStage1",
+      "name": "Plantação de batata",
+      "textures": {
+        "all": "potatoes_stage1"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 289,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 155,
+      "key": "potatoesStage2",
+      "name": "Plantação de batata",
+      "textures": {
+        "all": "potatoes_stage2"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 289,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 156,
+      "key": "potatoesStage3",
+      "name": "Batatas maduras",
+      "textures": {
+        "all": "potatoes_stage3"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 289,
+          "amount": 3,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 157,
+      "key": "oakDoor",
+      "name": "Porta de carvalho",
+      "textures": {
+        "all": "oak_door_bottom"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.8,
+      "drops": [
+        {
+          "item": 157,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "wood",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 158,
+      "key": "oakDoorTop",
+      "name": "Porta de carvalho",
+      "textures": {
+        "all": "oak_door_top"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.8,
+      "drops": [
+        {
+          "item": 157,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "wood",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 159,
+      "key": "oakTrapdoor",
+      "name": "Alçapão de carvalho",
+      "textures": {
+        "all": "oak_trapdoor"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.8,
+      "drops": [
+        {
+          "item": 159,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "wood",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 160,
+      "key": "oakSlab",
+      "name": "Laje de carvalho",
+      "textures": {
+        "all": "oak_planks"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.6,
+      "drops": [
+        {
+          "item": 160,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 161,
+      "key": "cobbleSlab",
+      "name": "Laje de pedregulho",
+      "textures": {
+        "all": "cobblestone"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 2,
+      "drops": [
+        {
+          "item": 161,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 162,
+      "key": "stoneBrickSlab",
+      "name": "Laje de tijolos de pedra",
+      "textures": {
+        "all": "stone_bricks"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 2,
+      "drops": [
+        {
+          "item": 162,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 163,
+      "key": "oakStairs",
+      "name": "Escada de carvalho",
+      "textures": {
+        "all": "oak_planks"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.8,
+      "drops": [
+        {
+          "item": 163,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 164,
+      "key": "cobbleStairs",
+      "name": "Escada de pedregulho",
+      "textures": {
+        "all": "cobblestone"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 2,
+      "drops": [
+        {
+          "item": 164,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 165,
+      "key": "stoneBrickStairs",
+      "name": "Escada de tijolos de pedra",
+      "textures": {
+        "all": "stone_bricks"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 2,
+      "drops": [
+        {
+          "item": 165,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 166,
+      "key": "oakFence",
+      "name": "Cerca de carvalho",
+      "textures": {
+        "all": "oak_planks"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.8,
+      "drops": [
+        {
+          "item": 166,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 167,
+      "key": "oakFenceGate",
+      "name": "Portão de carvalho",
+      "textures": {
+        "all": "oak_planks"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.8,
+      "drops": [
+        {
+          "item": 167,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 168,
+      "key": "ladder",
+      "name": "Escada de mão",
+      "textures": {
+        "all": "ladder_block"
+      },
+      "render": "cutout",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.4,
+      "drops": [
+        {
+          "item": 168,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "utility",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 169,
+      "key": "tnt",
+      "name": "TNT",
+      "textures": {
+        "top": "tnt_top",
+        "bottom": "tnt_bottom",
+        "side": "tnt_side"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.05,
+      "drops": [
+        {
+          "item": 169,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "utility",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 170,
+      "key": "emeraldOre",
+      "name": "Minério de esmeralda",
+      "textures": {
+        "all": "emerald_ore"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 3,
+      "drops": [
+        {
+          "item": 294,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "ore",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 171,
+      "key": "ironBlock",
+      "name": "Bloco de ferro",
+      "textures": {
+        "all": "iron_block"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 3.2,
+      "drops": [
+        {
+          "item": 171,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 172,
+      "key": "seagrass",
+      "name": "Erva marinha",
+      "textures": {
+        "all": "seagrass"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 172,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0,
+      "waterlogged": true,
+      "replaceable": true,
+      "requiresSupport": false
+    },
+    {
+      "id": 173,
+      "key": "kelp",
+      "name": "Alga",
+      "textures": {
+        "all": "kelp_plant"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 173,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "plant",
+      "tint": null,
+      "emissive": 0,
+      "waterlogged": true,
+      "replaceable": true,
+      "requiresSupport": false
+    },
+    {
+      "id": 174,
+      "key": "tubeCoralFan",
+      "name": "Leque de coral tubo",
+      "textures": {
+        "all": "tube_coral_fan"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 174,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0,
+      "waterlogged": true,
+      "replaceable": true,
+      "requiresSupport": true
+    },
+    {
+      "id": 175,
+      "key": "brainCoralFan",
+      "name": "Leque de coral cérebro",
+      "textures": {
+        "all": "brain_coral_fan"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 175,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0,
+      "waterlogged": true,
+      "replaceable": true,
+      "requiresSupport": true
+    },
+    {
+      "id": 176,
+      "key": "bubbleCoralFan",
+      "name": "Leque de coral bolha",
+      "textures": {
+        "all": "bubble_coral_fan"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 176,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0,
+      "waterlogged": true,
+      "replaceable": true,
+      "requiresSupport": true
+    },
+    {
+      "id": 177,
+      "key": "fireCoralFan",
+      "name": "Leque de coral fogo",
+      "textures": {
+        "all": "fire_coral_fan"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 177,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0,
+      "waterlogged": true,
+      "replaceable": true,
+      "requiresSupport": true
+    },
+    {
+      "id": 178,
+      "key": "hornCoralFan",
+      "name": "Leque de coral chifre",
+      "textures": {
+        "all": "horn_coral_fan"
+      },
+      "render": "cross",
+      "solid": false,
+      "collidable": false,
+      "breakable": true,
+      "hardness": 0.1,
+      "drops": [
+        {
+          "item": 178,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0,
+      "waterlogged": true,
+      "replaceable": true,
+      "requiresSupport": true
+    },
+    {
+      "id": 179,
+      "key": "tubeCoralBlock",
+      "name": "Bloco de coral tubo",
+      "textures": {
+        "all": "tube_coral_block"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 179,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 180,
+      "key": "brainCoralBlock",
+      "name": "Bloco de coral cérebro",
+      "textures": {
+        "all": "brain_coral_block"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 180,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 181,
+      "key": "bubbleCoralBlock",
+      "name": "Bloco de coral bolha",
+      "textures": {
+        "all": "bubble_coral_block"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 181,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 182,
+      "key": "fireCoralBlock",
+      "name": "Bloco de coral fogo",
+      "textures": {
+        "all": "fire_coral_block"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 182,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 183,
+      "key": "hornCoralBlock",
+      "name": "Bloco de coral chifre",
+      "textures": {
+        "all": "horn_coral_block"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 183,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 184,
+      "key": "prismarine",
+      "name": "Prismarinho",
+      "textures": {
+        "all": "prismarine"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 184,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 185,
+      "key": "prismarineBricks",
+      "name": "Tijolos de prismarinho",
+      "textures": {
+        "all": "prismarine_bricks"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 185,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 186,
+      "key": "darkPrismarine",
+      "name": "Prismarinho escuro",
+      "textures": {
+        "all": "dark_prismarine"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 1.5,
+      "drops": [
+        {
+          "item": 186,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "building",
+      "tint": null,
+      "emissive": 0
+    },
+    {
+      "id": 187,
+      "key": "seaLantern",
+      "name": "Lanterna do mar",
+      "textures": {
+        "all": "sea_lantern"
+      },
+      "render": "opaque",
+      "solid": true,
+      "collidable": true,
+      "breakable": true,
+      "hardness": 0.3,
+      "drops": [
+        {
+          "item": 187,
+          "amount": 1,
+          "chance": 1
+        }
+      ],
+      "stackSize": 64,
+      "category": "decoration",
+      "tint": null,
+      "emissive": 0.9,
+      "lightEmission": 15,
+      "preferredTool": "pickaxe"
+    }
+  ],
+  "items": [
+    {
+      "id": 100,
+      "key": "apple",
+      "name": "Maçã",
+      "texture": "apple",
+      "stackSize": 64,
+      "category": "food",
+      "food": 5,
+      "tool": null
+    },
+    {
+      "id": 101,
+      "key": "bread",
+      "name": "Pão",
+      "texture": "bread",
+      "stackSize": 64,
+      "category": "food",
+      "food": 8,
+      "tool": null
+    },
+    {
+      "id": 102,
+      "key": "stick",
+      "name": "Graveto",
+      "texture": "stick",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 103,
+      "key": "coal",
+      "name": "Carvão",
+      "texture": "coal",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 104,
+      "key": "rawIron",
+      "name": "Ferro bruto",
+      "texture": "raw_iron",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 105,
+      "key": "rawCopper",
+      "name": "Cobre bruto",
+      "texture": "raw_copper",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 106,
+      "key": "ironIngot",
+      "name": "Lingote de ferro",
+      "texture": "iron_ingot",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 107,
+      "key": "diamond",
+      "name": "Diamante",
+      "texture": "diamond",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 108,
+      "key": "wheat",
+      "name": "Trigo",
+      "texture": "wheat",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 109,
+      "key": "woodPick",
+      "name": "Picareta de madeira",
+      "texture": "wooden_pickaxe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "pickaxe",
+        "speed": 2.2,
+        "tier": 1,
+        "durability": 80
+      }
+    },
+    {
+      "id": 110,
+      "key": "stonePick",
+      "name": "Picareta de pedra",
+      "texture": "stone_pickaxe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "pickaxe",
+        "speed": 3.8,
+        "tier": 2,
+        "durability": 180
+      }
+    },
+    {
+      "id": 111,
+      "key": "ironPick",
+      "name": "Picareta de ferro",
+      "texture": "iron_pickaxe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "pickaxe",
+        "speed": 6,
+        "tier": 3,
+        "durability": 350
+      }
+    },
+    {
+      "id": 112,
+      "key": "diamondPick",
+      "name": "Picareta de diamante",
+      "texture": "diamond_pickaxe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "pickaxe",
+        "speed": 9,
+        "tier": 4,
+        "durability": 1000
+      }
+    },
+    {
+      "id": 114,
+      "key": "clayBall",
+      "name": "Bola de argila",
+      "texture": "clay_ball",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 115,
+      "key": "brick",
+      "name": "Tijolo",
+      "texture": "brick",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 116,
+      "key": "copperIngot",
+      "name": "Lingote de cobre",
+      "texture": "copper_ingot",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 117,
+      "key": "flintSteel",
+      "name": "Pederneira",
+      "texture": "flint_and_steel",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "igniter",
+        "speed": 1,
+        "tier": 0,
+        "durability": 90,
+        "attackDamage": 1
+      }
+    },
+    {
+      "id": 118,
+      "key": "flint",
+      "name": "Sílex",
+      "texture": "flint",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 119,
+      "key": "woodenaxe",
+      "name": "Machado de madeira",
+      "texture": "wooden_axe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "axe",
+        "speed": 2.2,
+        "tier": 1,
+        "durability": 80,
+        "attackDamage": 3
+      }
+    },
+    {
+      "id": 120,
+      "key": "woodenshovel",
+      "name": "Pá de madeira",
+      "texture": "wooden_shovel",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "shovel",
+        "speed": 2.2,
+        "tier": 1,
+        "durability": 80,
+        "attackDamage": 3
+      }
+    },
+    {
+      "id": 121,
+      "key": "woodensword",
+      "name": "Espada de madeira",
+      "texture": "wooden_sword",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "sword",
+        "speed": 2.2,
+        "tier": 1,
+        "durability": 80,
+        "attackDamage": 4
+      }
+    },
+    {
+      "id": 122,
+      "key": "stoneaxe",
+      "name": "Machado de pedra",
+      "texture": "stone_axe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "axe",
+        "speed": 3.8,
+        "tier": 2,
+        "durability": 180,
+        "attackDamage": 4
+      }
+    },
+    {
+      "id": 123,
+      "key": "stoneshovel",
+      "name": "Pá de pedra",
+      "texture": "stone_shovel",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "shovel",
+        "speed": 3.8,
+        "tier": 2,
+        "durability": 180,
+        "attackDamage": 4
+      }
+    },
+    {
+      "id": 124,
+      "key": "stonesword",
+      "name": "Espada de pedra",
+      "texture": "stone_sword",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "sword",
+        "speed": 3.8,
+        "tier": 2,
+        "durability": 180,
+        "attackDamage": 5
+      }
+    },
+    {
+      "id": 125,
+      "key": "ironaxe",
+      "name": "Machado de ferro",
+      "texture": "iron_axe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "axe",
+        "speed": 6,
+        "tier": 3,
+        "durability": 350,
+        "attackDamage": 5
+      }
+    },
+    {
+      "id": 126,
+      "key": "ironshovel",
+      "name": "Pá de ferro",
+      "texture": "iron_shovel",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "shovel",
+        "speed": 6,
+        "tier": 3,
+        "durability": 350,
+        "attackDamage": 5
+      }
+    },
+    {
+      "id": 127,
+      "key": "ironsword",
+      "name": "Espada de ferro",
+      "texture": "iron_sword",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "sword",
+        "speed": 6,
+        "tier": 3,
+        "durability": 350,
+        "attackDamage": 6
+      }
+    },
+    {
+      "id": 128,
+      "key": "diamondaxe",
+      "name": "Machado de diamante",
+      "texture": "diamond_axe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "axe",
+        "speed": 9,
+        "tier": 4,
+        "durability": 1000,
+        "attackDamage": 6
+      }
+    },
+    {
+      "id": 129,
+      "key": "diamondshovel",
+      "name": "Pá de diamante",
+      "texture": "diamond_shovel",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "shovel",
+        "speed": 9,
+        "tier": 4,
+        "durability": 1000,
+        "attackDamage": 6
+      }
+    },
+    {
+      "id": 130,
+      "key": "diamondsword",
+      "name": "Espada de diamante",
+      "texture": "diamond_sword",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "sword",
+        "speed": 9,
+        "tier": 4,
+        "durability": 1000,
+        "attackDamage": 7
+      }
+    },
+    {
+      "id": 131,
+      "key": "goldIngot",
+      "name": "Lingote de ouro",
+      "texture": "gold_ingot",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 132,
+      "key": "goldenpickaxe",
+      "name": "Picareta de ouro",
+      "texture": "golden_pickaxe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "pickaxe",
+        "speed": 10,
+        "tier": 1,
+        "durability": 55,
+        "attackDamage": 4
+      }
+    },
+    {
+      "id": 133,
+      "key": "goldenaxe",
+      "name": "Machado de ouro",
+      "texture": "golden_axe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "axe",
+        "speed": 10,
+        "tier": 1,
+        "durability": 55,
+        "attackDamage": 4
+      }
+    },
+    {
+      "id": 134,
+      "key": "goldenshovel",
+      "name": "Pá de ouro",
+      "texture": "golden_shovel",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "shovel",
+        "speed": 10,
+        "tier": 1,
+        "durability": 55,
+        "attackDamage": 4
+      }
+    },
+    {
+      "id": 135,
+      "key": "goldensword",
+      "name": "Espada de ouro",
+      "texture": "golden_sword",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "sword",
+        "speed": 10,
+        "tier": 1,
+        "durability": 55,
+        "attackDamage": 4
+      }
+    },
+    {
+      "id": 136,
+      "key": "shears",
+      "name": "Tesoura",
+      "texture": "shears",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "shears",
+        "speed": 8,
+        "tier": 2,
+        "durability": 238,
+        "attackDamage": 2
+      }
+    },
+    {
+      "id": 260,
+      "key": "bow",
+      "name": "Arco",
+      "texture": "item_bow",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "bow",
+        "speed": 1,
+        "tier": 1,
+        "durability": 384,
+        "attackDamage": 2
+      }
+    },
+    {
+      "id": 261,
+      "key": "arrow",
+      "name": "Flecha",
+      "texture": "item_arrow",
+      "stackSize": 64,
+      "category": "tool",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 262,
+      "key": "shield",
+      "name": "Escudo",
+      "texture": "entity_shield_base",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "shield",
+        "speed": 1,
+        "tier": 2,
+        "durability": 336,
+        "attackDamage": 2
+      }
+    },
+    {
+      "id": 263,
+      "key": "leatherHelmet",
+      "name": "Capuz de couro",
+      "texture": "item_leather_helmet",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 1,
+        "durability": 55
+      }
+    },
+    {
+      "id": 264,
+      "key": "leatherChestplate",
+      "name": "Túnica de couro",
+      "texture": "item_leather_chestplate",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 1,
+        "durability": 80
+      }
+    },
+    {
+      "id": 265,
+      "key": "leatherLeggings",
+      "name": "Calças de couro",
+      "texture": "item_leather_leggings",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 1,
+        "durability": 75
+      }
+    },
+    {
+      "id": 266,
+      "key": "leatherBoots",
+      "name": "Botas de couro",
+      "texture": "item_leather_boots",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 1,
+        "durability": 65
+      }
+    },
+    {
+      "id": 267,
+      "key": "ironHelmet",
+      "name": "Capacete de ferro",
+      "texture": "item_iron_helmet",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 2,
+        "durability": 165
+      }
+    },
+    {
+      "id": 268,
+      "key": "ironChestplate",
+      "name": "Peitoral de ferro",
+      "texture": "item_iron_chestplate",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 2,
+        "durability": 240
+      }
+    },
+    {
+      "id": 269,
+      "key": "ironLeggings",
+      "name": "Calças de ferro",
+      "texture": "item_iron_leggings",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 2,
+        "durability": 225
+      }
+    },
+    {
+      "id": 270,
+      "key": "ironBoots",
+      "name": "Botas de ferro",
+      "texture": "item_iron_boots",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 2,
+        "durability": 195
+      }
+    },
+    {
+      "id": 271,
+      "key": "goldenHelmet",
+      "name": "Capacete de ouro",
+      "texture": "item_golden_helmet",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 2,
+        "durability": 77
+      }
+    },
+    {
+      "id": 272,
+      "key": "goldenChestplate",
+      "name": "Peitoral de ouro",
+      "texture": "item_golden_chestplate",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 2,
+        "durability": 112
+      }
+    },
+    {
+      "id": 273,
+      "key": "goldenLeggings",
+      "name": "Calças de ouro",
+      "texture": "item_golden_leggings",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 2,
+        "durability": 105
+      }
+    },
+    {
+      "id": 274,
+      "key": "goldenBoots",
+      "name": "Botas de ouro",
+      "texture": "item_golden_boots",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 2,
+        "durability": 91
+      }
+    },
+    {
+      "id": 275,
+      "key": "diamondHelmet",
+      "name": "Capacete de diamante",
+      "texture": "item_diamond_helmet",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 3,
+        "durability": 363
+      }
+    },
+    {
+      "id": 276,
+      "key": "diamondChestplate",
+      "name": "Peitoral de diamante",
+      "texture": "item_diamond_chestplate",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 3,
+        "durability": 528
+      }
+    },
+    {
+      "id": 277,
+      "key": "diamondLeggings",
+      "name": "Calças de diamante",
+      "texture": "item_diamond_leggings",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 3,
+        "durability": 495
+      }
+    },
+    {
+      "id": 278,
+      "key": "diamondBoots",
+      "name": "Botas de diamante",
+      "texture": "item_diamond_boots",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "armor",
+        "speed": 1,
+        "tier": 3,
+        "durability": 429
+      }
+    },
+    {
+      "id": 279,
+      "key": "bucket",
+      "name": "Balde",
+      "texture": "item_bucket",
+      "stackSize": 16,
+      "category": "utility",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 280,
+      "key": "waterBucket",
+      "name": "Balde de água",
+      "texture": "item_water_bucket",
+      "stackSize": 1,
+      "category": "utility",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 281,
+      "key": "lavaBucket",
+      "name": "Balde de lava",
+      "texture": "item_lava_bucket",
+      "stackSize": 1,
+      "category": "utility",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 282,
+      "key": "woodenHoe",
+      "name": "Enxada de madeira",
+      "texture": "item_wooden_hoe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "hoe",
+        "speed": 2,
+        "tier": 1,
+        "durability": 59,
+        "attackDamage": 2
+      }
+    },
+    {
+      "id": 283,
+      "key": "stoneHoe",
+      "name": "Enxada de pedra",
+      "texture": "item_stone_hoe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "hoe",
+        "speed": 4,
+        "tier": 2,
+        "durability": 131,
+        "attackDamage": 3
+      }
+    },
+    {
+      "id": 284,
+      "key": "ironHoe",
+      "name": "Enxada de ferro",
+      "texture": "item_iron_hoe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "hoe",
+        "speed": 6,
+        "tier": 3,
+        "durability": 250,
+        "attackDamage": 4
+      }
+    },
+    {
+      "id": 285,
+      "key": "goldenHoe",
+      "name": "Enxada de ouro",
+      "texture": "item_golden_hoe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "hoe",
+        "speed": 12,
+        "tier": 1,
+        "durability": 32,
+        "attackDamage": 2
+      }
+    },
+    {
+      "id": 286,
+      "key": "diamondHoe",
+      "name": "Enxada de diamante",
+      "texture": "item_diamond_hoe",
+      "stackSize": 1,
+      "category": "tool",
+      "food": 0,
+      "tool": {
+        "type": "hoe",
+        "speed": 8,
+        "tier": 4,
+        "durability": 1561,
+        "attackDamage": 5
+      }
+    },
+    {
+      "id": 287,
+      "key": "wheatSeeds",
+      "name": "Sementes de trigo",
+      "texture": "item_wheat_seeds",
+      "stackSize": 64,
+      "category": "nature",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 288,
+      "key": "carrot",
+      "name": "Cenoura",
+      "texture": "item_carrot",
+      "stackSize": 64,
+      "category": "food",
+      "food": 3,
+      "tool": null
+    },
+    {
+      "id": 289,
+      "key": "potato",
+      "name": "Batata",
+      "texture": "item_potato",
+      "stackSize": 64,
+      "category": "food",
+      "food": 1,
+      "tool": null
+    },
+    {
+      "id": 290,
+      "key": "bakedPotato",
+      "name": "Batata assada",
+      "texture": "item_baked_potato",
+      "stackSize": 64,
+      "category": "food",
+      "food": 5,
+      "tool": null
+    },
+    {
+      "id": 291,
+      "key": "bone",
+      "name": "Osso",
+      "texture": "item_bone",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 292,
+      "key": "boneMeal",
+      "name": "Farinha de osso",
+      "texture": "item_bone_meal",
+      "stackSize": 64,
+      "category": "utility",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 293,
+      "key": "gunpowder",
+      "name": "Pólvora",
+      "texture": "item_gunpowder",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 294,
+      "key": "emerald",
+      "name": "Esmeralda",
+      "texture": "item_emerald",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 295,
+      "key": "leather",
+      "name": "Couro",
+      "texture": "item_leather",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 296,
+      "key": "feather",
+      "name": "Pena",
+      "texture": "item_feather",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 297,
+      "key": "egg",
+      "name": "Ovo",
+      "texture": "item_egg",
+      "stackSize": 16,
+      "category": "food",
+      "food": 1,
+      "tool": null
+    },
+    {
+      "id": 298,
+      "key": "rottenFlesh",
+      "name": "Carne podre",
+      "texture": "item_rotten_flesh",
+      "stackSize": 64,
+      "category": "food",
+      "food": 2,
+      "tool": null
+    },
+    {
+      "id": 299,
+      "key": "inkSac",
+      "name": "Bolsa de tinta",
+      "texture": "item_ink_sac",
+      "stackSize": 64,
+      "category": "resource",
+      "food": 0,
+      "tool": null
+    },
+    {
+      "id": 300,
+      "key": "rawBeef",
+      "name": "Bife cru",
+      "texture": "item_beef",
+      "stackSize": 64,
+      "category": "food",
+      "food": 3,
+      "tool": null
+    },
+    {
+      "id": 301,
+      "key": "cookedBeef",
+      "name": "Filé assado",
+      "texture": "item_cooked_beef",
+      "stackSize": 64,
+      "category": "food",
+      "food": 8,
+      "tool": null
+    },
+    {
+      "id": 302,
+      "key": "rawPorkchop",
+      "name": "Costeleta de porco crua",
+      "texture": "item_porkchop",
+      "stackSize": 64,
+      "category": "food",
+      "food": 3,
+      "tool": null
+    },
+    {
+      "id": 303,
+      "key": "cookedPorkchop",
+      "name": "Costeleta de porco assada",
+      "texture": "item_cooked_porkchop",
+      "stackSize": 64,
+      "category": "food",
+      "food": 8,
+      "tool": null
+    },
+    {
+      "id": 304,
+      "key": "rawChicken",
+      "name": "Frango cru",
+      "texture": "item_chicken",
+      "stackSize": 64,
+      "category": "food",
+      "food": 2,
+      "tool": null
+    },
+    {
+      "id": 305,
+      "key": "cookedChicken",
+      "name": "Frango assado",
+      "texture": "item_cooked_chicken",
+      "stackSize": 64,
+      "category": "food",
+      "food": 6,
+      "tool": null
+    },
+    {
+      "id": 306,
+      "key": "rawMutton",
+      "name": "Carneiro cru",
+      "texture": "item_mutton",
+      "stackSize": 64,
+      "category": "food",
+      "food": 2,
+      "tool": null
+    },
+    {
+      "id": 307,
+      "key": "cookedMutton",
+      "name": "Carneiro assado",
+      "texture": "item_cooked_mutton",
+      "stackSize": 64,
+      "category": "food",
+      "food": 6,
+      "tool": null
+    },
+    {
+      "id": 308,
+      "key": "rawCod",
+      "name": "Bacalhau cru",
+      "texture": "item_cod",
+      "stackSize": 64,
+      "category": "food",
+      "food": 2,
+      "tool": null
+    },
+    {
+      "id": 309,
+      "key": "cookedCod",
+      "name": "Bacalhau assado",
+      "texture": "item_cooked_cod",
+      "stackSize": 64,
+      "category": "food",
+      "food": 5,
+      "tool": null
+    }
+  ],
+  "recipes": [
+    {
+      "key": "oak-planks",
+      "name": "Serrar tábuas",
+      "ingredients": [
+        {
+          "item": 6,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 8,
+        "amount": 4
+      }
+    },
+    {
+      "key": "oak-sticks",
+      "name": "Fazer gravetos",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 102,
+        "amount": 4
+      }
+    },
+    {
+      "key": "oak-bench",
+      "name": "Montar bancada",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 45,
+        "amount": 1
+      }
+    },
+    {
+      "key": "oak-pick",
+      "name": "Picareta de madeira",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 109,
+        "amount": 1
+      }
+    },
+    {
+      "key": "birch-planks",
+      "name": "Serrar tábuas",
+      "ingredients": [
+        {
+          "item": 15,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 17,
+        "amount": 4
+      }
+    },
+    {
+      "key": "birch-sticks",
+      "name": "Fazer gravetos",
+      "ingredients": [
+        {
+          "item": 17,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 102,
+        "amount": 4
+      }
+    },
+    {
+      "key": "birch-bench",
+      "name": "Montar bancada",
+      "ingredients": [
+        {
+          "item": 17,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 45,
+        "amount": 1
+      }
+    },
+    {
+      "key": "birch-pick",
+      "name": "Picareta de madeira",
+      "ingredients": [
+        {
+          "item": 17,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 109,
+        "amount": 1
+      }
+    },
+    {
+      "key": "spruce-planks",
+      "name": "Serrar tábuas",
+      "ingredients": [
+        {
+          "item": 18,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 20,
+        "amount": 4
+      }
+    },
+    {
+      "key": "spruce-sticks",
+      "name": "Fazer gravetos",
+      "ingredients": [
+        {
+          "item": 20,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 102,
+        "amount": 4
+      }
+    },
+    {
+      "key": "spruce-bench",
+      "name": "Montar bancada",
+      "ingredients": [
+        {
+          "item": 20,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 45,
+        "amount": 1
+      }
+    },
+    {
+      "key": "spruce-pick",
+      "name": "Picareta de madeira",
+      "ingredients": [
+        {
+          "item": 20,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 109,
+        "amount": 1
+      }
+    },
+    {
+      "key": "cherry-planks",
+      "name": "Serrar tábuas",
+      "ingredients": [
+        {
+          "item": 46,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 48,
+        "amount": 4
+      }
+    },
+    {
+      "key": "cherry-sticks",
+      "name": "Fazer gravetos",
+      "ingredients": [
+        {
+          "item": 48,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 102,
+        "amount": 4
+      }
+    },
+    {
+      "key": "cherry-bench",
+      "name": "Montar bancada",
+      "ingredients": [
+        {
+          "item": 48,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 45,
+        "amount": 1
+      }
+    },
+    {
+      "key": "cherry-pick",
+      "name": "Picareta de madeira",
+      "ingredients": [
+        {
+          "item": 48,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 109,
+        "amount": 1
+      }
+    },
+    {
+      "key": "stone-pick",
+      "name": "Picareta de pedra",
+      "ingredients": [
+        {
+          "item": 24,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 110,
+        "amount": 1
+      }
+    },
+    {
+      "key": "iron-pick",
+      "name": "Picareta de ferro",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 111,
+        "amount": 1
+      }
+    },
+    {
+      "key": "diamond-pick",
+      "name": "Picareta de diamante",
+      "ingredients": [
+        {
+          "item": 107,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 112,
+        "amount": 1
+      }
+    },
+    {
+      "key": "torch",
+      "name": "Tochas",
+      "ingredients": [
+        {
+          "item": 103,
+          "amount": 1
+        },
+        {
+          "item": 102,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 42,
+        "amount": 4
+      }
+    },
+    {
+      "key": "bricks",
+      "name": "Assentar tijolos",
+      "ingredients": [
+        {
+          "item": 115,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 25,
+        "amount": 1
+      }
+    },
+    {
+      "key": "stone-bricks",
+      "name": "Talhar pedra",
+      "ingredients": [
+        {
+          "item": 3,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 26,
+        "amount": 4
+      }
+    },
+    {
+      "key": "bread",
+      "name": "Assar pão",
+      "ingredients": [
+        {
+          "item": 108,
+          "amount": 3
+        }
+      ],
+      "output": {
+        "item": 101,
+        "amount": 1
+      }
+    },
+    {
+      "key": "sandstone",
+      "name": "Compactar arenito",
+      "ingredients": [
+        {
+          "item": 4,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 33,
+        "amount": 1
+      }
+    },
+    {
+      "key": "chest",
+      "name": "Montar baú",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 8
+        }
+      ],
+      "output": {
+        "item": 51,
+        "amount": 1
+      }
+    },
+    {
+      "key": "barrel",
+      "name": "Montar barril",
+      "ingredients": [
+        {
+          "item": 20,
+          "amount": 6
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 83,
+        "amount": 1
+      }
+    },
+    {
+      "key": "bed",
+      "name": "Montar cama",
+      "ingredients": [
+        {
+          "item": 79,
+          "amount": 3
+        },
+        {
+          "item": 8,
+          "amount": 3
+        }
+      ],
+      "output": {
+        "item": 77,
+        "amount": 1
+      }
+    },
+    {
+      "key": "furnace",
+      "name": "Montar fornalha",
+      "ingredients": [
+        {
+          "item": 24,
+          "amount": 8
+        }
+      ],
+      "output": {
+        "item": 52,
+        "amount": 1
+      }
+    },
+    {
+      "key": "flint-steel",
+      "name": "Montar pederneira",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 1
+        },
+        {
+          "item": 118,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 117,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-119",
+      "name": "Machado",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 119,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-120",
+      "name": "Pá",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 1
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 120,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-121",
+      "name": "Espada",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 121,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-122",
+      "name": "Machado",
+      "ingredients": [
+        {
+          "item": 24,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 122,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-123",
+      "name": "Pá",
+      "ingredients": [
+        {
+          "item": 24,
+          "amount": 1
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 123,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-124",
+      "name": "Espada",
+      "ingredients": [
+        {
+          "item": 24,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 124,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-125",
+      "name": "Machado",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 125,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-126",
+      "name": "Pá",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 1
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 126,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-127",
+      "name": "Espada",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 127,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-128",
+      "name": "Machado",
+      "ingredients": [
+        {
+          "item": 107,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 128,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-129",
+      "name": "Pá",
+      "ingredients": [
+        {
+          "item": 107,
+          "amount": 1
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 129,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-130",
+      "name": "Espada",
+      "ingredients": [
+        {
+          "item": 107,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 130,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-132",
+      "name": "Picareta de ouro",
+      "ingredients": [
+        {
+          "item": 131,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 132,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-133",
+      "name": "Machado de ouro",
+      "ingredients": [
+        {
+          "item": 131,
+          "amount": 3
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 133,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-134",
+      "name": "Pá de ouro",
+      "ingredients": [
+        {
+          "item": 131,
+          "amount": 1
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 134,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-135",
+      "name": "Espada de ouro",
+      "ingredients": [
+        {
+          "item": 131,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 135,
+        "amount": 1
+      }
+    },
+    {
+      "key": "tool-136",
+      "name": "Tesoura",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 136,
+        "amount": 1
+      }
+    },
+    {
+      "key": "shield",
+      "name": "Escudo",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 6
+        },
+        {
+          "item": 106,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 262,
+        "amount": 1
+      }
+    },
+    {
+      "key": "bow",
+      "name": "Arco",
+      "ingredients": [
+        {
+          "item": 102,
+          "amount": 3
+        },
+        {
+          "item": 88,
+          "amount": 3
+        }
+      ],
+      "output": {
+        "item": 260,
+        "amount": 1
+      }
+    },
+    {
+      "key": "bow-feather",
+      "name": "Arco de caça",
+      "ingredients": [
+        {
+          "item": 102,
+          "amount": 3
+        },
+        {
+          "item": 295,
+          "amount": 3
+        }
+      ],
+      "output": {
+        "item": 260,
+        "amount": 1
+      }
+    },
+    {
+      "key": "arrow",
+      "name": "Flechas",
+      "ingredients": [
+        {
+          "item": 118,
+          "amount": 1
+        },
+        {
+          "item": 102,
+          "amount": 1
+        },
+        {
+          "item": 296,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 261,
+        "amount": 4
+      }
+    },
+    {
+      "key": "bucket",
+      "name": "Balde",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 3
+        }
+      ],
+      "output": {
+        "item": 279,
+        "amount": 1
+      }
+    },
+    {
+      "key": "iron-block",
+      "name": "Bloco de ferro",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 9
+        }
+      ],
+      "output": {
+        "item": 171,
+        "amount": 1
+      }
+    },
+    {
+      "key": "iron-from-block",
+      "name": "Barras de ferro",
+      "ingredients": [
+        {
+          "item": 171,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 106,
+        "amount": 9
+      }
+    },
+    {
+      "key": "leather-helmet",
+      "name": "Capacete de couro",
+      "ingredients": [
+        {
+          "item": 295,
+          "amount": 5
+        }
+      ],
+      "output": {
+        "item": 263,
+        "amount": 1
+      }
+    },
+    {
+      "key": "leather-chestplate",
+      "name": "Peitoral de couro",
+      "ingredients": [
+        {
+          "item": 295,
+          "amount": 8
+        }
+      ],
+      "output": {
+        "item": 264,
+        "amount": 1
+      }
+    },
+    {
+      "key": "leather-leggings",
+      "name": "Calças de couro",
+      "ingredients": [
+        {
+          "item": 295,
+          "amount": 7
+        }
+      ],
+      "output": {
+        "item": 265,
+        "amount": 1
+      }
+    },
+    {
+      "key": "leather-boots",
+      "name": "Botas de couro",
+      "ingredients": [
+        {
+          "item": 295,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 266,
+        "amount": 1
+      }
+    },
+    {
+      "key": "iron-helmet",
+      "name": "Capacete de ferro",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 5
+        }
+      ],
+      "output": {
+        "item": 267,
+        "amount": 1
+      }
+    },
+    {
+      "key": "iron-chestplate",
+      "name": "Peitoral de ferro",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 8
+        }
+      ],
+      "output": {
+        "item": 268,
+        "amount": 1
+      }
+    },
+    {
+      "key": "iron-leggings",
+      "name": "Calças de ferro",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 7
+        }
+      ],
+      "output": {
+        "item": 269,
+        "amount": 1
+      }
+    },
+    {
+      "key": "iron-boots",
+      "name": "Botas de ferro",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 270,
+        "amount": 1
+      }
+    },
+    {
+      "key": "golden-helmet",
+      "name": "Capacete de ouro",
+      "ingredients": [
+        {
+          "item": 131,
+          "amount": 5
+        }
+      ],
+      "output": {
+        "item": 271,
+        "amount": 1
+      }
+    },
+    {
+      "key": "golden-chestplate",
+      "name": "Peitoral de ouro",
+      "ingredients": [
+        {
+          "item": 131,
+          "amount": 8
+        }
+      ],
+      "output": {
+        "item": 272,
+        "amount": 1
+      }
+    },
+    {
+      "key": "golden-leggings",
+      "name": "Calças de ouro",
+      "ingredients": [
+        {
+          "item": 131,
+          "amount": 7
+        }
+      ],
+      "output": {
+        "item": 273,
+        "amount": 1
+      }
+    },
+    {
+      "key": "golden-boots",
+      "name": "Botas de ouro",
+      "ingredients": [
+        {
+          "item": 131,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 274,
+        "amount": 1
+      }
+    },
+    {
+      "key": "diamond-helmet",
+      "name": "Capacete de diamante",
+      "ingredients": [
+        {
+          "item": 107,
+          "amount": 5
+        }
+      ],
+      "output": {
+        "item": 275,
+        "amount": 1
+      }
+    },
+    {
+      "key": "diamond-chestplate",
+      "name": "Peitoral de diamante",
+      "ingredients": [
+        {
+          "item": 107,
+          "amount": 8
+        }
+      ],
+      "output": {
+        "item": 276,
+        "amount": 1
+      }
+    },
+    {
+      "key": "diamond-leggings",
+      "name": "Calças de diamante",
+      "ingredients": [
+        {
+          "item": 107,
+          "amount": 7
+        }
+      ],
+      "output": {
+        "item": 277,
+        "amount": 1
+      }
+    },
+    {
+      "key": "diamond-boots",
+      "name": "Botas de diamante",
+      "ingredients": [
+        {
+          "item": 107,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 278,
+        "amount": 1
+      }
+    },
+    {
+      "key": "wooden-hoe",
+      "name": "Enxada de madeira",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 282,
+        "amount": 1
+      }
+    },
+    {
+      "key": "stone-hoe",
+      "name": "Enxada de pedra",
+      "ingredients": [
+        {
+          "item": 24,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 283,
+        "amount": 1
+      }
+    },
+    {
+      "key": "iron-hoe",
+      "name": "Enxada de ferro",
+      "ingredients": [
+        {
+          "item": 106,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 284,
+        "amount": 1
+      }
+    },
+    {
+      "key": "golden-hoe",
+      "name": "Enxada de ouro",
+      "ingredients": [
+        {
+          "item": 131,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 285,
+        "amount": 1
+      }
+    },
+    {
+      "key": "diamond-hoe",
+      "name": "Enxada de diamante",
+      "ingredients": [
+        {
+          "item": 107,
+          "amount": 2
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 286,
+        "amount": 1
+      }
+    },
+    {
+      "key": "bone-meal",
+      "name": "Farinha de osso",
+      "ingredients": [
+        {
+          "item": 291,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 292,
+        "amount": 3
+      }
+    },
+    {
+      "key": "wheat-seeds-from-wheat",
+      "name": "Sementes de trigo",
+      "ingredients": [
+        {
+          "item": 108,
+          "amount": 1
+        }
+      ],
+      "output": {
+        "item": 287,
+        "amount": 2
+      }
+    },
+    {
+      "key": "tnt",
+      "name": "TNT",
+      "ingredients": [
+        {
+          "item": 293,
+          "amount": 5
+        },
+        {
+          "item": 4,
+          "amount": 4
+        }
+      ],
+      "output": {
+        "item": 169,
+        "amount": 1
+      }
+    },
+    {
+      "key": "oak-door",
+      "name": "Porta de carvalho",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 6
+        }
+      ],
+      "output": {
+        "item": 157,
+        "amount": 3
+      }
+    },
+    {
+      "key": "oak-trapdoor",
+      "name": "Alçapão de carvalho",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 6
+        }
+      ],
+      "output": {
+        "item": 159,
+        "amount": 2
+      }
+    },
+    {
+      "key": "oak-slab",
+      "name": "Laje de carvalho",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 3
+        }
+      ],
+      "output": {
+        "item": 160,
+        "amount": 6
+      }
+    },
+    {
+      "key": "cobble-slab",
+      "name": "Laje de pedregulho",
+      "ingredients": [
+        {
+          "item": 24,
+          "amount": 3
+        }
+      ],
+      "output": {
+        "item": 161,
+        "amount": 6
+      }
+    },
+    {
+      "key": "stone-brick-slab",
+      "name": "Laje de tijolos de pedra",
+      "ingredients": [
+        {
+          "item": 26,
+          "amount": 3
+        }
+      ],
+      "output": {
+        "item": 162,
+        "amount": 6
+      }
+    },
+    {
+      "key": "oak-stairs",
+      "name": "Escada de carvalho",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 6
+        }
+      ],
+      "output": {
+        "item": 163,
+        "amount": 4
+      }
+    },
+    {
+      "key": "cobble-stairs",
+      "name": "Escada de pedregulho",
+      "ingredients": [
+        {
+          "item": 24,
+          "amount": 6
+        }
+      ],
+      "output": {
+        "item": 164,
+        "amount": 4
+      }
+    },
+    {
+      "key": "stone-brick-stairs",
+      "name": "Escada de tijolos de pedra",
+      "ingredients": [
+        {
+          "item": 26,
+          "amount": 6
+        }
+      ],
+      "output": {
+        "item": 165,
+        "amount": 4
+      }
+    },
+    {
+      "key": "oak-fence",
+      "name": "Cerca de carvalho",
+      "ingredients": [
+        {
+          "item": 8,
+          "amount": 4
+        },
+        {
+          "item": 102,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 166,
+        "amount": 3
+      }
+    },
+    {
+      "key": "oak-fence-gate",
+      "name": "Portão de carvalho",
+      "ingredients": [
+        {
+          "item": 102,
+          "amount": 4
+        },
+        {
+          "item": 8,
+          "amount": 2
+        }
+      ],
+      "output": {
+        "item": 167,
+        "amount": 1
+      }
+    },
+    {
+      "key": "ladder",
+      "name": "Escada de mão",
+      "ingredients": [
+        {
+          "item": 102,
+          "amount": 7
+        }
+      ],
+      "output": {
+        "item": 168,
+        "amount": 3
+      }
+    }
+  ],
+  "textures": {
+    "andesite": "textures/block/andesite.png",
+    "apple": "textures/item/apple.png",
+    "barrel_bottom": "textures/block/barrel_bottom.png",
+    "barrel_side": "textures/block/barrel_side.png",
+    "barrel_top": "textures/block/barrel_top.png",
+    "basalt_side": "textures/block/basalt_side.png",
+    "basalt_top": "textures/block/basalt_top.png",
+    "bedrock": "textures/block/bedrock.png",
+    "birch_leaves": "textures/block/birch_leaves.png",
+    "birch_log": "textures/block/birch_log.png",
+    "birch_log_top": "textures/block/birch_log_top.png",
+    "birch_planks": "textures/block/birch_planks.png",
+    "blackstone": "textures/block/blackstone.png",
+    "blue_stained_glass": "textures/block/blue_stained_glass.png",
+    "blue_wool": "textures/block/blue_wool.png",
+    "bookshelf": "textures/block/bookshelf.png",
+    "bread": "textures/item/bread.png",
+    "brick": "textures/item/brick.png",
+    "bricks": "textures/block/bricks.png",
+    "cactus_bottom": "textures/block/cactus_bottom.png",
+    "cactus_side": "textures/block/cactus_side.png",
+    "cactus_top": "textures/block/cactus_top.png",
+    "cherry_leaves": "textures/block/cherry_leaves.png",
+    "cherry_log": "textures/block/cherry_log.png",
+    "cherry_log_top": "textures/block/cherry_log_top.png",
+    "cherry_planks": "textures/block/cherry_planks.png",
+    "chest_normal": "textures/entity/chest/normal.png",
+    "chiseled_stone_bricks": "textures/block/chiseled_stone_bricks.png",
+    "clay": "textures/block/clay.png",
+    "clay_ball": "textures/item/clay_ball.png",
+    "coal": "textures/item/coal.png",
+    "coal_ore": "textures/block/coal_ore.png",
+    "cobblestone": "textures/block/cobblestone.png",
+    "cobweb": "textures/block/cobweb.png",
+    "copper_ingot": "textures/item/copper_ingot.png",
+    "copper_ore": "textures/block/copper_ore.png",
+    "cracked_nether_bricks": "textures/block/cracked_nether_bricks.png",
+    "cracked_polished_blackstone_bricks": "textures/block/cracked_polished_blackstone_bricks.png",
+    "cracked_stone_bricks": "textures/block/cracked_stone_bricks.png",
+    "crafting_table_front": "textures/block/crafting_table_front.png",
+    "crafting_table_side": "textures/block/crafting_table_side.png",
+    "crafting_table_top": "textures/block/crafting_table_top.png",
+    "crimson_fungus": "textures/block/crimson_fungus.png",
+    "crimson_nylium": "textures/block/crimson_nylium.png",
+    "crimson_nylium_side": "textures/block/crimson_nylium_side.png",
+    "crimson_roots": "textures/block/crimson_roots.png",
+    "crimson_stem": "textures/block/crimson_stem.png",
+    "crimson_stem_top": "textures/block/crimson_stem_top.png",
+    "dandelion": "textures/block/dandelion.png",
+    "destroy_stage_0": "textures/block/destroy_stage_0.png",
+    "destroy_stage_1": "textures/block/destroy_stage_1.png",
+    "destroy_stage_2": "textures/block/destroy_stage_2.png",
+    "destroy_stage_3": "textures/block/destroy_stage_3.png",
+    "destroy_stage_4": "textures/block/destroy_stage_4.png",
+    "destroy_stage_5": "textures/block/destroy_stage_5.png",
+    "destroy_stage_6": "textures/block/destroy_stage_6.png",
+    "destroy_stage_7": "textures/block/destroy_stage_7.png",
+    "destroy_stage_8": "textures/block/destroy_stage_8.png",
+    "destroy_stage_9": "textures/block/destroy_stage_9.png",
+    "diamond": "textures/item/diamond.png",
+    "diamond_axe": "textures/item/diamond_axe.png",
+    "diamond_ore": "textures/block/diamond_ore.png",
+    "diamond_pickaxe": "textures/item/diamond_pickaxe.png",
+    "diamond_shovel": "textures/item/diamond_shovel.png",
+    "diamond_sword": "textures/item/diamond_sword.png",
+    "diorite": "textures/block/diorite.png",
+    "dirt": "textures/block/dirt.png",
+    "entity_bed_red": "textures/entity/bed/red.png",
+    "fern": "textures/block/fern.png",
+    "fire_0": "textures/block/fire_0.png",
+    "flint": "textures/item/flint.png",
+    "flint_and_steel": "textures/item/flint_and_steel.png",
+    "furnace_front": "textures/block/furnace_front.png",
+    "furnace_front_on": "textures/block/furnace_front_on.png",
+    "furnace_side": "textures/block/furnace_side.png",
+    "furnace_top": "textures/block/furnace_top.png",
+    "glass": "textures/block/glass.png",
+    "glowstone": "textures/block/glowstone.png",
+    "gold_ingot": "textures/item/gold_ingot.png",
+    "golden_axe": "textures/item/golden_axe.png",
+    "golden_pickaxe": "textures/item/golden_pickaxe.png",
+    "golden_shovel": "textures/item/golden_shovel.png",
+    "golden_sword": "textures/item/golden_sword.png",
+    "granite": "textures/block/granite.png",
+    "grass_block_side": "textures/block/grass_block_side.png",
+    "grass_block_top": "textures/block/grass_block_top.png",
+    "gravel": "textures/block/gravel.png",
+    "hay_block_side": "textures/block/hay_block_side.png",
+    "hay_block_top": "textures/block/hay_block_top.png",
+    "ice": "textures/block/ice.png",
+    "iron_axe": "textures/item/iron_axe.png",
+    "iron_ingot": "textures/item/iron_ingot.png",
+    "iron_ore": "textures/block/iron_ore.png",
+    "iron_pickaxe": "textures/item/iron_pickaxe.png",
+    "iron_shovel": "textures/item/iron_shovel.png",
+    "iron_sword": "textures/item/iron_sword.png",
+    "lava_still": "textures/block/lava_still.png",
+    "moss_block": "textures/block/moss_block.png",
+    "mossy_cobblestone": "textures/block/mossy_cobblestone.png",
+    "mossy_stone_bricks": "textures/block/mossy_stone_bricks.png",
+    "nether_bricks": "textures/block/nether_bricks.png",
+    "nether_portal": "textures/block/nether_portal.png",
+    "nether_wart_block": "textures/block/nether_wart_block.png",
+    "netherrack": "textures/block/netherrack.png",
+    "oak_leaves": "textures/block/oak_leaves.png",
+    "oak_log": "textures/block/oak_log.png",
+    "oak_log_top": "textures/block/oak_log_top.png",
+    "oak_planks": "textures/block/oak_planks.png",
+    "obsidian": "textures/block/obsidian.png",
+    "polished_blackstone_bricks": "textures/block/polished_blackstone_bricks.png",
+    "poppy": "textures/block/poppy.png",
+    "raw_copper": "textures/item/raw_copper.png",
+    "raw_iron": "textures/item/raw_iron.png",
+    "red_nether_bricks": "textures/block/red_nether_bricks.png",
+    "red_sand": "textures/block/red_sand.png",
+    "red_wool": "textures/block/red_wool.png",
+    "sand": "textures/block/sand.png",
+    "sandstone": "textures/block/sandstone.png",
+    "sandstone_bottom": "textures/block/sandstone_bottom.png",
+    "sandstone_top": "textures/block/sandstone_top.png",
+    "short_grass": "textures/block/short_grass.png",
+    "shroomlight": "textures/block/shroomlight.png",
+    "snow": "textures/block/snow.png",
+    "soul_sand": "textures/block/soul_sand.png",
+    "soul_soil": "textures/block/soul_soil.png",
+    "spruce_leaves": "textures/block/spruce_leaves.png",
+    "spruce_log": "textures/block/spruce_log.png",
+    "spruce_log_top": "textures/block/spruce_log_top.png",
+    "spruce_planks": "textures/block/spruce_planks.png",
+    "stick": "textures/item/stick.png",
+    "stone": "textures/block/stone.png",
+    "stone_axe": "textures/item/stone_axe.png",
+    "stone_bricks": "textures/block/stone_bricks.png",
+    "stone_pickaxe": "textures/item/stone_pickaxe.png",
+    "stone_shovel": "textures/item/stone_shovel.png",
+    "stone_sword": "textures/item/stone_sword.png",
+    "terracotta": "textures/block/terracotta.png",
+    "torch": "textures/block/torch.png",
+    "warped_fungus": "textures/block/warped_fungus.png",
+    "warped_nylium": "textures/block/warped_nylium.png",
+    "warped_nylium_side": "textures/block/warped_nylium_side.png",
+    "warped_roots": "textures/block/warped_roots.png",
+    "warped_stem": "textures/block/warped_stem.png",
+    "warped_stem_top": "textures/block/warped_stem_top.png",
+    "warped_wart_block": "textures/block/warped_wart_block.png",
+    "water_still": "textures/block/water_still.png",
+    "wheat": "textures/item/wheat.png",
+    "wheat_stage7": "textures/block/wheat_stage7.png",
+    "white_wool": "textures/block/white_wool.png",
+    "wooden_axe": "textures/item/wooden_axe.png",
+    "wooden_pickaxe": "textures/item/wooden_pickaxe.png",
+    "wooden_shovel": "textures/item/wooden_shovel.png",
+    "wooden_sword": "textures/item/wooden_sword.png",
+    "yellow_stained_glass": "textures/block/yellow_stained_glass.png",
+    "yellow_wool": "textures/block/yellow_wool.png",
+    "shears": "textures/item/shears.png",
+    "farmland": "textures/block/farmland.png",
+    "farmland_moist": "textures/block/farmland_moist.png",
+    "wheat_stage0": "textures/block/wheat_stage0.png",
+    "wheat_stage1": "textures/block/wheat_stage1.png",
+    "wheat_stage2": "textures/block/wheat_stage2.png",
+    "wheat_stage3": "textures/block/wheat_stage3.png",
+    "wheat_stage4": "textures/block/wheat_stage4.png",
+    "wheat_stage5": "textures/block/wheat_stage5.png",
+    "wheat_stage6": "textures/block/wheat_stage6.png",
+    "carrots_stage0": "textures/block/carrots_stage0.png",
+    "carrots_stage1": "textures/block/carrots_stage1.png",
+    "carrots_stage2": "textures/block/carrots_stage2.png",
+    "carrots_stage3": "textures/block/carrots_stage3.png",
+    "potatoes_stage0": "textures/block/potatoes_stage0.png",
+    "potatoes_stage1": "textures/block/potatoes_stage1.png",
+    "potatoes_stage2": "textures/block/potatoes_stage2.png",
+    "potatoes_stage3": "textures/block/potatoes_stage3.png",
+    "oak_door_bottom": "textures/block/oak_door_bottom.png",
+    "oak_door_top": "textures/block/oak_door_top.png",
+    "oak_trapdoor": "textures/block/oak_trapdoor.png",
+    "ladder_block": "textures/block/ladder.png",
+    "tnt_side": "textures/block/tnt_side.png",
+    "tnt_top": "textures/block/tnt_top.png",
+    "tnt_bottom": "textures/block/tnt_bottom.png",
+    "emerald_ore": "textures/block/emerald_ore.png",
+    "iron_block": "textures/block/iron_block.png",
+    "item_oak_door": "textures/item/oak_door.png",
+    "item_bow": "textures/item/bow.png",
+    "item_bow_pulling_0": "textures/item/bow_pulling_0.png",
+    "item_bow_pulling_1": "textures/item/bow_pulling_1.png",
+    "item_bow_pulling_2": "textures/item/bow_pulling_2.png",
+    "item_arrow": "textures/item/arrow.png",
+    "entity_shield_base": "textures/entity/shield_base_nopattern.png",
+    "item_leather_helmet": "textures/item/leather_helmet.png",
+    "item_leather_chestplate": "textures/item/leather_chestplate.png",
+    "item_leather_leggings": "textures/item/leather_leggings.png",
+    "item_leather_boots": "textures/item/leather_boots.png",
+    "item_iron_helmet": "textures/item/iron_helmet.png",
+    "item_iron_chestplate": "textures/item/iron_chestplate.png",
+    "item_iron_leggings": "textures/item/iron_leggings.png",
+    "item_iron_boots": "textures/item/iron_boots.png",
+    "item_golden_helmet": "textures/item/golden_helmet.png",
+    "item_golden_chestplate": "textures/item/golden_chestplate.png",
+    "item_golden_leggings": "textures/item/golden_leggings.png",
+    "item_golden_boots": "textures/item/golden_boots.png",
+    "item_diamond_helmet": "textures/item/diamond_helmet.png",
+    "item_diamond_chestplate": "textures/item/diamond_chestplate.png",
+    "item_diamond_leggings": "textures/item/diamond_leggings.png",
+    "item_diamond_boots": "textures/item/diamond_boots.png",
+    "item_bucket": "textures/item/bucket.png",
+    "item_water_bucket": "textures/item/water_bucket.png",
+    "item_lava_bucket": "textures/item/lava_bucket.png",
+    "item_wooden_hoe": "textures/item/wooden_hoe.png",
+    "item_stone_hoe": "textures/item/stone_hoe.png",
+    "item_iron_hoe": "textures/item/iron_hoe.png",
+    "item_golden_hoe": "textures/item/golden_hoe.png",
+    "item_diamond_hoe": "textures/item/diamond_hoe.png",
+    "item_wheat_seeds": "textures/item/wheat_seeds.png",
+    "item_carrot": "textures/item/carrot.png",
+    "item_potato": "textures/item/potato.png",
+    "item_baked_potato": "textures/item/baked_potato.png",
+    "item_bone": "textures/item/bone.png",
+    "item_bone_meal": "textures/item/bone_meal.png",
+    "item_gunpowder": "textures/item/gunpowder.png",
+    "item_emerald": "textures/item/emerald.png",
+    "item_leather": "textures/item/leather.png",
+    "item_feather": "textures/item/feather.png",
+    "item_egg": "textures/item/egg.png",
+    "item_rotten_flesh": "textures/item/rotten_flesh.png",
+    "item_ink_sac": "textures/item/ink_sac.png",
+    "item_beef": "textures/item/beef.png",
+    "item_cooked_beef": "textures/item/cooked_beef.png",
+    "item_porkchop": "textures/item/porkchop.png",
+    "item_cooked_porkchop": "textures/item/cooked_porkchop.png",
+    "item_chicken": "textures/item/chicken.png",
+    "item_cooked_chicken": "textures/item/cooked_chicken.png",
+    "item_mutton": "textures/item/mutton.png",
+    "item_cooked_mutton": "textures/item/cooked_mutton.png",
+    "item_cod": "textures/item/cod.png",
+    "item_cooked_cod": "textures/item/cooked_cod.png",
+    "seagrass": "textures/block/seagrass.png",
+    "kelp_plant": "textures/block/kelp_plant.png",
+    "tube_coral_fan": "textures/block/tube_coral_fan.png",
+    "brain_coral_fan": "textures/block/brain_coral_fan.png",
+    "bubble_coral_fan": "textures/block/bubble_coral_fan.png",
+    "fire_coral_fan": "textures/block/fire_coral_fan.png",
+    "horn_coral_fan": "textures/block/horn_coral_fan.png",
+    "tube_coral_block": "textures/block/tube_coral_block.png",
+    "brain_coral_block": "textures/block/brain_coral_block.png",
+    "bubble_coral_block": "textures/block/bubble_coral_block.png",
+    "fire_coral_block": "textures/block/fire_coral_block.png",
+    "horn_coral_block": "textures/block/horn_coral_block.png",
+    "prismarine": "textures/block/prismarine.png",
+    "prismarine_bricks": "textures/block/prismarine_bricks.png",
+    "dark_prismarine": "textures/block/dark_prismarine.png",
+    "sea_lantern": "textures/block/sea_lantern.png"
+  }
+}

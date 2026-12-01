@@ -1,0 +1,324 @@
+{
+  "sand": {
+    "falling": true
+  },
+  "gravel": {
+    "falling": true
+  },
+  "redSand": {
+    "falling": true
+  },
+  "water": {
+    "fluid": true,
+    "replaceable": true,
+    "creativeVisible": false
+  },
+  "lava": {
+    "fluid": true
+  },
+  "torch": {
+    "shape": "torch",
+    "bounds": [
+      0.4375,
+      0,
+      0.4375,
+      0.5625,
+      0.625,
+      0.5625
+    ],
+    "requiresSupport": true,
+    "replaceable": true,
+    "offhand": true
+  },
+  "cactus": {
+    "shape": "cactus",
+    "bounds": [
+      0.0625,
+      0,
+      0.0625,
+      0.9375,
+      1,
+      0.9375
+    ],
+    "canSupportTorch": false
+  },
+  "oakLeaves": {
+    "canSupportTorch": false
+  },
+  "birchLeaves": {
+    "canSupportTorch": false
+  },
+  "spruceLeaves": {
+    "canSupportTorch": false
+  },
+  "cherryLeaves": {
+    "canSupportTorch": false
+  },
+  "glass": {
+    "canSupportTorch": false
+  },
+  "ice": {
+    "canSupportTorch": false
+  },
+  "yellowStainedGlass": {
+    "canSupportTorch": false
+  },
+  "blueStainedGlass": {
+    "canSupportTorch": false
+  },
+  "bed": {
+    "shape": "bedFoot",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      0.5625,
+      1
+    ],
+    "canSupportTorch": false,
+    "canSupportFire": false
+  },
+  "bedHead": {
+    "shape": "bedHead",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      0.5625,
+      1
+    ],
+    "canSupportTorch": false,
+    "canSupportFire": false,
+    "creativeVisible": false
+  },
+  "cobweb": {
+    "requiresSupport": false,
+    "replaceable": false,
+    "canSupportFire": false
+  },
+  "farmland": {
+    "shape": "farmland",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      0.9375,
+      1
+    ],
+    "canSupportTorch": false,
+    "canSupportFire": false
+  },
+  "farmlandMoist": {
+    "shape": "farmland",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      0.9375,
+      1
+    ],
+    "canSupportTorch": false,
+    "canSupportFire": false,
+    "creativeVisible": false
+  },
+  "wheatStage0": {
+    "creativeVisible": false
+  },
+  "wheatStage1": {
+    "creativeVisible": false
+  },
+  "wheatStage2": {
+    "creativeVisible": false
+  },
+  "wheatStage3": {
+    "creativeVisible": false
+  },
+  "wheatStage4": {
+    "creativeVisible": false
+  },
+  "wheatStage5": {
+    "creativeVisible": false
+  },
+  "wheatStage6": {
+    "creativeVisible": false
+  },
+  "carrotsStage0": {
+    "creativeVisible": false
+  },
+  "carrotsStage1": {
+    "creativeVisible": false
+  },
+  "carrotsStage2": {
+    "creativeVisible": false
+  },
+  "carrotsStage3": {
+    "creativeVisible": false
+  },
+  "potatoesStage0": {
+    "creativeVisible": false
+  },
+  "potatoesStage1": {
+    "creativeVisible": false
+  },
+  "potatoesStage2": {
+    "creativeVisible": false
+  },
+  "potatoesStage3": {
+    "creativeVisible": false
+  },
+  "oakDoor": {
+    "shape": "doorBottom",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0.1875
+    ],
+    "canSupportTorch": false,
+    "canSupportFire": false
+  },
+  "oakDoorTop": {
+    "shape": "doorTop",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0.1875
+    ],
+    "canSupportTorch": false,
+    "canSupportFire": false,
+    "creativeVisible": false
+  },
+  "oakTrapdoor": {
+    "shape": "trapdoor",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      0.1875,
+      1
+    ],
+    "canSupportTorch": false,
+    "canSupportFire": false
+  },
+  "oakSlab": {
+    "shape": "slab",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      0.5,
+      1
+    ],
+    "canSupportTorch": false
+  },
+  "cobbleSlab": {
+    "shape": "slab",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      0.5,
+      1
+    ],
+    "canSupportTorch": false
+  },
+  "stoneBrickSlab": {
+    "shape": "slab",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      0.5,
+      1
+    ],
+    "canSupportTorch": false
+  },
+  "oakStairs": {
+    "shape": "stairs",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "canSupportTorch": false
+  },
+  "cobbleStairs": {
+    "shape": "stairs",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "canSupportTorch": false
+  },
+  "stoneBrickStairs": {
+    "shape": "stairs",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "canSupportTorch": false
+  },
+  "oakFence": {
+    "shape": "fence",
+    "bounds": [
+      0.375,
+      0,
+      0.375,
+      0.625,
+      1.5,
+      0.625
+    ],
+    "canSupportTorch": true
+  },
+  "oakFenceGate": {
+    "shape": "fenceGate",
+    "bounds": [
+      0,
+      0,
+      0.375,
+      1,
+      1.5,
+      0.625
+    ],
+    "canSupportTorch": false
+  },
+  "ladder": {
+    "shape": "ladder",
+    "bounds": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0.125
+    ],
+    "requiresSupport": true,
+    "replaceable": false,
+    "canSupportTorch": false,
+    "canSupportFire": false
+  }
+}

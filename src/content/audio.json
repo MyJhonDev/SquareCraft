@@ -1,0 +1,1172 @@
+{
+  "events": {
+    "material.stone.step": {
+      "files": [
+        "assets/sounds/step/stone1.ogg",
+        "assets/sounds/step/stone2.ogg",
+        "assets/sounds/step/stone3.ogg",
+        "assets/sounds/step/stone4.ogg",
+        "assets/sounds/step/stone5.ogg",
+        "assets/sounds/step/stone6.ogg"
+      ],
+      "category": "player",
+      "gain": 0.32,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 25,
+      "loop": false
+    },
+    "material.stone.land": {
+      "files": [
+        "assets/sounds/step/stone1.ogg",
+        "assets/sounds/step/stone2.ogg",
+        "assets/sounds/step/stone3.ogg",
+        "assets/sounds/step/stone4.ogg",
+        "assets/sounds/step/stone5.ogg",
+        "assets/sounds/step/stone6.ogg"
+      ],
+      "category": "player",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 30,
+      "loop": false
+    },
+    "material.stone.hit": {
+      "files": [
+        "assets/sounds/dig/stone1.ogg",
+        "assets/sounds/dig/stone2.ogg",
+        "assets/sounds/dig/stone3.ogg",
+        "assets/sounds/dig/stone4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.3,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.stone.break": {
+      "files": [
+        "assets/sounds/dig/stone1.ogg",
+        "assets/sounds/dig/stone2.ogg",
+        "assets/sounds/dig/stone3.ogg",
+        "assets/sounds/dig/stone4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.72,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "material.stone.place": {
+      "files": [
+        "assets/sounds/step/stone1.ogg",
+        "assets/sounds/step/stone2.ogg",
+        "assets/sounds/step/stone3.ogg",
+        "assets/sounds/step/stone4.ogg",
+        "assets/sounds/step/stone5.ogg",
+        "assets/sounds/step/stone6.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.wood.step": {
+      "files": [
+        "assets/sounds/step/wood1.ogg",
+        "assets/sounds/step/wood2.ogg",
+        "assets/sounds/step/wood3.ogg",
+        "assets/sounds/step/wood4.ogg",
+        "assets/sounds/step/wood5.ogg",
+        "assets/sounds/step/wood6.ogg"
+      ],
+      "category": "player",
+      "gain": 0.32,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 25,
+      "loop": false
+    },
+    "material.wood.land": {
+      "files": [
+        "assets/sounds/step/wood1.ogg",
+        "assets/sounds/step/wood2.ogg",
+        "assets/sounds/step/wood3.ogg",
+        "assets/sounds/step/wood4.ogg",
+        "assets/sounds/step/wood5.ogg",
+        "assets/sounds/step/wood6.ogg"
+      ],
+      "category": "player",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 30,
+      "loop": false
+    },
+    "material.wood.hit": {
+      "files": [
+        "assets/sounds/dig/wood1.ogg",
+        "assets/sounds/dig/wood2.ogg",
+        "assets/sounds/dig/wood3.ogg",
+        "assets/sounds/dig/wood4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.3,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.wood.break": {
+      "files": [
+        "assets/sounds/dig/wood1.ogg",
+        "assets/sounds/dig/wood2.ogg",
+        "assets/sounds/dig/wood3.ogg",
+        "assets/sounds/dig/wood4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.72,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "material.wood.place": {
+      "files": [
+        "assets/sounds/step/wood1.ogg",
+        "assets/sounds/step/wood2.ogg",
+        "assets/sounds/step/wood3.ogg",
+        "assets/sounds/step/wood4.ogg",
+        "assets/sounds/step/wood5.ogg",
+        "assets/sounds/step/wood6.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.grass.step": {
+      "files": [
+        "assets/sounds/step/grass1.ogg",
+        "assets/sounds/step/grass2.ogg",
+        "assets/sounds/step/grass3.ogg",
+        "assets/sounds/step/grass4.ogg",
+        "assets/sounds/step/grass5.ogg",
+        "assets/sounds/step/grass6.ogg"
+      ],
+      "category": "player",
+      "gain": 0.32,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 25,
+      "loop": false
+    },
+    "material.grass.land": {
+      "files": [
+        "assets/sounds/step/grass1.ogg",
+        "assets/sounds/step/grass2.ogg",
+        "assets/sounds/step/grass3.ogg",
+        "assets/sounds/step/grass4.ogg",
+        "assets/sounds/step/grass5.ogg",
+        "assets/sounds/step/grass6.ogg"
+      ],
+      "category": "player",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 30,
+      "loop": false
+    },
+    "material.grass.hit": {
+      "files": [
+        "assets/sounds/dig/grass1.ogg",
+        "assets/sounds/dig/grass2.ogg",
+        "assets/sounds/dig/grass3.ogg",
+        "assets/sounds/dig/grass4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.3,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.grass.break": {
+      "files": [
+        "assets/sounds/dig/grass1.ogg",
+        "assets/sounds/dig/grass2.ogg",
+        "assets/sounds/dig/grass3.ogg",
+        "assets/sounds/dig/grass4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.72,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "material.grass.place": {
+      "files": [
+        "assets/sounds/step/grass1.ogg",
+        "assets/sounds/step/grass2.ogg",
+        "assets/sounds/step/grass3.ogg",
+        "assets/sounds/step/grass4.ogg",
+        "assets/sounds/step/grass5.ogg",
+        "assets/sounds/step/grass6.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.dirt.step": {
+      "files": [
+        "assets/sounds/step/grass1.ogg",
+        "assets/sounds/step/grass2.ogg",
+        "assets/sounds/step/grass3.ogg",
+        "assets/sounds/step/grass4.ogg",
+        "assets/sounds/step/grass5.ogg",
+        "assets/sounds/step/grass6.ogg"
+      ],
+      "category": "player",
+      "gain": 0.32,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 25,
+      "loop": false
+    },
+    "material.dirt.land": {
+      "files": [
+        "assets/sounds/step/grass1.ogg",
+        "assets/sounds/step/grass2.ogg",
+        "assets/sounds/step/grass3.ogg",
+        "assets/sounds/step/grass4.ogg",
+        "assets/sounds/step/grass5.ogg",
+        "assets/sounds/step/grass6.ogg"
+      ],
+      "category": "player",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 30,
+      "loop": false
+    },
+    "material.dirt.hit": {
+      "files": [
+        "assets/sounds/dig/grass1.ogg",
+        "assets/sounds/dig/grass2.ogg",
+        "assets/sounds/dig/grass3.ogg",
+        "assets/sounds/dig/grass4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.3,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.dirt.break": {
+      "files": [
+        "assets/sounds/dig/grass1.ogg",
+        "assets/sounds/dig/grass2.ogg",
+        "assets/sounds/dig/grass3.ogg",
+        "assets/sounds/dig/grass4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.72,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "material.dirt.place": {
+      "files": [
+        "assets/sounds/step/grass1.ogg",
+        "assets/sounds/step/grass2.ogg",
+        "assets/sounds/step/grass3.ogg",
+        "assets/sounds/step/grass4.ogg",
+        "assets/sounds/step/grass5.ogg",
+        "assets/sounds/step/grass6.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.sand.step": {
+      "files": [
+        "assets/sounds/step/sand1.ogg",
+        "assets/sounds/step/sand2.ogg",
+        "assets/sounds/step/sand3.ogg",
+        "assets/sounds/step/sand4.ogg",
+        "assets/sounds/step/sand5.ogg"
+      ],
+      "category": "player",
+      "gain": 0.32,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 25,
+      "loop": false
+    },
+    "material.sand.land": {
+      "files": [
+        "assets/sounds/step/sand1.ogg",
+        "assets/sounds/step/sand2.ogg",
+        "assets/sounds/step/sand3.ogg",
+        "assets/sounds/step/sand4.ogg",
+        "assets/sounds/step/sand5.ogg"
+      ],
+      "category": "player",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 30,
+      "loop": false
+    },
+    "material.sand.hit": {
+      "files": [
+        "assets/sounds/dig/sand1.ogg",
+        "assets/sounds/dig/sand2.ogg",
+        "assets/sounds/dig/sand3.ogg",
+        "assets/sounds/dig/sand4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.3,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.sand.break": {
+      "files": [
+        "assets/sounds/dig/sand1.ogg",
+        "assets/sounds/dig/sand2.ogg",
+        "assets/sounds/dig/sand3.ogg",
+        "assets/sounds/dig/sand4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.72,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "material.sand.place": {
+      "files": [
+        "assets/sounds/step/sand1.ogg",
+        "assets/sounds/step/sand2.ogg",
+        "assets/sounds/step/sand3.ogg",
+        "assets/sounds/step/sand4.ogg",
+        "assets/sounds/step/sand5.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.gravel.step": {
+      "files": [
+        "assets/sounds/step/gravel1.ogg",
+        "assets/sounds/step/gravel2.ogg",
+        "assets/sounds/step/gravel3.ogg",
+        "assets/sounds/step/gravel4.ogg"
+      ],
+      "category": "player",
+      "gain": 0.32,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 25,
+      "loop": false
+    },
+    "material.gravel.land": {
+      "files": [
+        "assets/sounds/step/gravel1.ogg",
+        "assets/sounds/step/gravel2.ogg",
+        "assets/sounds/step/gravel3.ogg",
+        "assets/sounds/step/gravel4.ogg"
+      ],
+      "category": "player",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 30,
+      "loop": false
+    },
+    "material.gravel.hit": {
+      "files": [
+        "assets/sounds/dig/gravel1.ogg",
+        "assets/sounds/dig/gravel2.ogg",
+        "assets/sounds/dig/gravel3.ogg",
+        "assets/sounds/dig/gravel4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.3,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.gravel.break": {
+      "files": [
+        "assets/sounds/dig/gravel1.ogg",
+        "assets/sounds/dig/gravel2.ogg",
+        "assets/sounds/dig/gravel3.ogg",
+        "assets/sounds/dig/gravel4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.72,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "material.gravel.place": {
+      "files": [
+        "assets/sounds/step/gravel1.ogg",
+        "assets/sounds/step/gravel2.ogg",
+        "assets/sounds/step/gravel3.ogg",
+        "assets/sounds/step/gravel4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.snow.step": {
+      "files": [
+        "assets/sounds/step/snow1.ogg",
+        "assets/sounds/step/snow2.ogg",
+        "assets/sounds/step/snow3.ogg",
+        "assets/sounds/step/snow4.ogg"
+      ],
+      "category": "player",
+      "gain": 0.32,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 25,
+      "loop": false
+    },
+    "material.snow.land": {
+      "files": [
+        "assets/sounds/step/snow1.ogg",
+        "assets/sounds/step/snow2.ogg",
+        "assets/sounds/step/snow3.ogg",
+        "assets/sounds/step/snow4.ogg"
+      ],
+      "category": "player",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 30,
+      "loop": false
+    },
+    "material.snow.hit": {
+      "files": [
+        "assets/sounds/dig/snow1.ogg",
+        "assets/sounds/dig/snow2.ogg",
+        "assets/sounds/dig/snow3.ogg",
+        "assets/sounds/dig/snow4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.3,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.snow.break": {
+      "files": [
+        "assets/sounds/dig/snow1.ogg",
+        "assets/sounds/dig/snow2.ogg",
+        "assets/sounds/dig/snow3.ogg",
+        "assets/sounds/dig/snow4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.72,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "material.snow.place": {
+      "files": [
+        "assets/sounds/step/snow1.ogg",
+        "assets/sounds/step/snow2.ogg",
+        "assets/sounds/step/snow3.ogg",
+        "assets/sounds/step/snow4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.cloth.step": {
+      "files": [
+        "assets/sounds/step/cloth1.ogg",
+        "assets/sounds/step/cloth2.ogg",
+        "assets/sounds/step/cloth3.ogg",
+        "assets/sounds/step/cloth4.ogg"
+      ],
+      "category": "player",
+      "gain": 0.32,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 25,
+      "loop": false
+    },
+    "material.cloth.land": {
+      "files": [
+        "assets/sounds/step/cloth1.ogg",
+        "assets/sounds/step/cloth2.ogg",
+        "assets/sounds/step/cloth3.ogg",
+        "assets/sounds/step/cloth4.ogg"
+      ],
+      "category": "player",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 30,
+      "loop": false
+    },
+    "material.cloth.hit": {
+      "files": [
+        "assets/sounds/dig/cloth1.ogg",
+        "assets/sounds/dig/cloth2.ogg",
+        "assets/sounds/dig/cloth3.ogg",
+        "assets/sounds/dig/cloth4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.3,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "material.cloth.break": {
+      "files": [
+        "assets/sounds/dig/cloth1.ogg",
+        "assets/sounds/dig/cloth2.ogg",
+        "assets/sounds/dig/cloth3.ogg",
+        "assets/sounds/dig/cloth4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.72,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "material.cloth.place": {
+      "files": [
+        "assets/sounds/step/cloth1.ogg",
+        "assets/sounds/step/cloth2.ogg",
+        "assets/sounds/step/cloth3.ogg",
+        "assets/sounds/step/cloth4.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "water.loop": {
+      "files": [
+        "assets/sounds/liquid/water.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.42,
+      "spatial": true,
+      "referenceDistance": 5,
+      "maxDistance": 52,
+      "loop": true
+    },
+    "lava.loop": {
+      "files": [
+        "assets/sounds/liquid/lava.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.55,
+      "spatial": true,
+      "referenceDistance": 5,
+      "maxDistance": 58,
+      "loop": true
+    },
+    "lava.pop": {
+      "files": [
+        "assets/sounds/liquid/lavapop.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 4,
+      "maxDistance": 42,
+      "loop": false
+    },
+    "water.enter": {
+      "files": [
+        "assets/sounds/liquid/splash.ogg",
+        "assets/sounds/liquid/splash2.ogg",
+        "assets/sounds/liquid/heavy_splash.ogg",
+        "assets/sounds/ambient/underwater/enter1.ogg",
+        "assets/sounds/ambient/underwater/enter2.ogg",
+        "assets/sounds/ambient/underwater/enter3.ogg"
+      ],
+      "category": "player",
+      "gain": 0.7,
+      "spatial": true,
+      "referenceDistance": 3,
+      "maxDistance": 34,
+      "loop": false
+    },
+    "water.exit": {
+      "files": [
+        "assets/sounds/liquid/splash.ogg",
+        "assets/sounds/liquid/splash2.ogg",
+        "assets/sounds/ambient/underwater/exit1.ogg",
+        "assets/sounds/ambient/underwater/exit2.ogg",
+        "assets/sounds/ambient/underwater/exit3.ogg"
+      ],
+      "category": "player",
+      "gain": 0.55,
+      "spatial": true,
+      "referenceDistance": 3,
+      "maxDistance": 32,
+      "loop": false
+    },
+    "water.swim": {
+      "files": [
+        "assets/sounds/liquid/swim1.ogg",
+        "assets/sounds/liquid/swim2.ogg",
+        "assets/sounds/liquid/swim3.ogg",
+        "assets/sounds/liquid/swim4.ogg",
+        "assets/sounds/liquid/swim5.ogg",
+        "assets/sounds/liquid/swim6.ogg",
+        "assets/sounds/liquid/swim7.ogg",
+        "assets/sounds/liquid/swim8.ogg",
+        "assets/sounds/liquid/swim9.ogg",
+        "assets/sounds/liquid/swim10.ogg",
+        "assets/sounds/liquid/swim11.ogg",
+        "assets/sounds/liquid/swim12.ogg",
+        "assets/sounds/liquid/swim13.ogg",
+        "assets/sounds/liquid/swim14.ogg",
+        "assets/sounds/liquid/swim15.ogg",
+        "assets/sounds/liquid/swim16.ogg",
+        "assets/sounds/liquid/swim17.ogg",
+        "assets/sounds/liquid/swim18.ogg"
+      ],
+      "category": "player",
+      "gain": 0.46,
+      "spatial": true,
+      "referenceDistance": 3,
+      "maxDistance": 30,
+      "loop": false
+    },
+    "underwater.loop": {
+      "files": [
+        "assets/sounds/ambient/underwater/underwater_ambience.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.34,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": true
+    },
+    "rain.loop": {
+      "files": [
+        "assets/sounds/ambient/weather/rain1.ogg",
+        "assets/sounds/ambient/weather/rain2.ogg",
+        "assets/sounds/ambient/weather/rain3.ogg",
+        "assets/sounds/ambient/weather/rain4.ogg",
+        "assets/sounds/ambient/weather/rain5.ogg",
+        "assets/sounds/ambient/weather/rain6.ogg",
+        "assets/sounds/ambient/weather/rain7.ogg",
+        "assets/sounds/ambient/weather/rain8.ogg"
+      ],
+      "category": "weather",
+      "gain": 0.58,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": true
+    },
+    "weather.thunder": {
+      "files": [
+        "assets/sounds/ambient/weather/thunder1.ogg",
+        "assets/sounds/ambient/weather/thunder2.ogg",
+        "assets/sounds/ambient/weather/thunder3.ogg"
+      ],
+      "category": "weather",
+      "gain": 0.9,
+      "spatial": true,
+      "referenceDistance": 14,
+      "maxDistance": 150,
+      "loop": false
+    },
+    "cave.accent": {
+      "files": [
+        "assets/sounds/ambient/cave/cave1.ogg",
+        "assets/sounds/ambient/cave/cave2.ogg",
+        "assets/sounds/ambient/cave/cave3.ogg",
+        "assets/sounds/ambient/cave/cave4.ogg",
+        "assets/sounds/ambient/cave/cave5.ogg",
+        "assets/sounds/ambient/cave/cave6.ogg",
+        "assets/sounds/ambient/cave/cave7.ogg",
+        "assets/sounds/ambient/cave/cave8.ogg",
+        "assets/sounds/ambient/cave/cave9.ogg",
+        "assets/sounds/ambient/cave/cave10.ogg",
+        "assets/sounds/ambient/cave/cave11.ogg",
+        "assets/sounds/ambient/cave/cave12.ogg",
+        "assets/sounds/ambient/cave/cave13.ogg",
+        "assets/sounds/ambient/cave/cave14.ogg",
+        "assets/sounds/ambient/cave/cave15.ogg",
+        "assets/sounds/ambient/cave/cave16.ogg",
+        "assets/sounds/ambient/cave/cave17.ogg",
+        "assets/sounds/ambient/cave/cave18.ogg",
+        "assets/sounds/ambient/cave/cave19.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.36,
+      "spatial": true,
+      "referenceDistance": 8,
+      "maxDistance": 70,
+      "loop": false
+    },
+    "nether.loop": {
+      "files": [
+        "assets/sounds/ambient/nether/nether_wastes/ambience.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.45,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": true
+    },
+    "nether.accent": {
+      "files": [
+        "assets/sounds/ambient/nether/nether_wastes/mood1.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/mood2.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/mood3.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/mood4.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/mood5.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/addition1.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/addition2.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/addition3.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/addition4.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/addition5.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/addition6.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/addition7.ogg",
+        "assets/sounds/ambient/nether/nether_wastes/addition8.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.4,
+      "spatial": true,
+      "referenceDistance": 8,
+      "maxDistance": 75,
+      "loop": false
+    },
+    "portal.loop": {
+      "files": [
+        "assets/sounds/portal/portal.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.55,
+      "spatial": true,
+      "referenceDistance": 4,
+      "maxDistance": 52,
+      "loop": true
+    },
+    "portal.activate": {
+      "files": [
+        "assets/sounds/portal/trigger.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.9,
+      "spatial": true,
+      "referenceDistance": 5,
+      "maxDistance": 70,
+      "loop": false
+    },
+    "portal.travel": {
+      "files": [
+        "assets/sounds/portal/travel.ogg"
+      ],
+      "category": "player",
+      "gain": 0.9,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": false
+    },
+    "fire.loop": {
+      "files": [
+        "assets/sounds/fire/fire.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.48,
+      "spatial": true,
+      "referenceDistance": 4,
+      "maxDistance": 42,
+      "loop": true
+    },
+    "fire.ignite": {
+      "files": [
+        "assets/sounds/fire/ignite.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.75,
+      "spatial": true,
+      "referenceDistance": 3,
+      "maxDistance": 36,
+      "loop": false
+    },
+    "chest.open": {
+      "files": [
+        "assets/sounds/block/chest/open.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.68,
+      "spatial": true,
+      "referenceDistance": 3,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "chest.close": {
+      "files": [
+        "assets/sounds/block/chest/close.ogg",
+        "assets/sounds/block/chest/close2.ogg",
+        "assets/sounds/block/chest/close3.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.62,
+      "spatial": true,
+      "referenceDistance": 3,
+      "maxDistance": 38,
+      "loop": false
+    },
+    "furnace.loop": {
+      "files": [
+        "assets/sounds/block/furnace/fire_crackle1.ogg",
+        "assets/sounds/block/furnace/fire_crackle2.ogg",
+        "assets/sounds/block/furnace/fire_crackle3.ogg",
+        "assets/sounds/block/furnace/fire_crackle4.ogg",
+        "assets/sounds/block/furnace/fire_crackle5.ogg"
+      ],
+      "category": "ambient",
+      "gain": 0.44,
+      "spatial": true,
+      "referenceDistance": 4,
+      "maxDistance": 38,
+      "loop": true
+    },
+    "ui.click": {
+      "files": [
+        "assets/sounds/random/click.ogg",
+        "assets/sounds/random/click_stereo.ogg"
+      ],
+      "category": "ui",
+      "gain": 0.38,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": false
+    },
+    "ui.open": {
+      "files": [
+        "assets/sounds/ui/toast/in.ogg"
+      ],
+      "category": "ui",
+      "gain": 0.34,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": false
+    },
+    "ui.close": {
+      "files": [
+        "assets/sounds/ui/toast/out.ogg"
+      ],
+      "category": "ui",
+      "gain": 0.3,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": false
+    },
+    "music.overworld": {
+      "files": [
+        "assets/sounds/music/game/calm1.ogg",
+        "assets/sounds/music/game/calm2.ogg"
+      ],
+      "category": "music",
+      "gain": 0.38,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": false
+    },
+    "music.creative": {
+      "files": [
+        "assets/sounds/music/game/creative/creative1.ogg"
+      ],
+      "category": "music",
+      "gain": 0.38,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": false
+    },
+    "music.nether": {
+      "files": [
+        "assets/sounds/music/game/nether/nether1.ogg",
+        "assets/sounds/music/game/nether/nether2.ogg"
+      ],
+      "category": "music",
+      "gain": 0.38,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 1,
+      "loop": false
+    },
+    "explosion": {
+      "files": [
+        "assets/sounds/ambient/weather/thunder1.ogg",
+        "assets/sounds/ambient/weather/thunder2.ogg",
+        "assets/sounds/ambient/weather/thunder3.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.85,
+      "spatial": true,
+      "referenceDistance": 4,
+      "maxDistance": 56,
+      "loop": false
+    },
+    "tnt.fuse": {
+      "files": [
+        "assets/sounds/fire/ignite.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.65,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 28,
+      "loop": false
+    },
+    "lava.fizz": {
+      "files": [
+        "assets/sounds/fire/ignite.ogg",
+        "assets/sounds/liquid/lavapop.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.55,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 24,
+      "loop": false
+    },
+    "bucket.fill": {
+      "files": [
+        "assets/sounds/liquid/splash.ogg",
+        "assets/sounds/liquid/splash2.ogg"
+      ],
+      "category": "player",
+      "gain": 0.45,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 20,
+      "loop": false
+    },
+    "bucket.empty": {
+      "files": [
+        "assets/sounds/liquid/heavy_splash.ogg",
+        "assets/sounds/liquid/splash.ogg"
+      ],
+      "category": "player",
+      "gain": 0.45,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 20,
+      "loop": false
+    },
+    "door.toggle": {
+      "files": [
+        "assets/sounds/block/chest/open.ogg",
+        "assets/sounds/block/chest/close.ogg"
+      ],
+      "category": "blocks",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 24,
+      "loop": false
+    },
+    "bow.shoot": {
+      "files": [
+        "assets/sounds/dig/cloth1.ogg",
+        "assets/sounds/dig/cloth2.ogg"
+      ],
+      "category": "player",
+      "gain": 0.52,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 28,
+      "loop": false
+    },
+    "arrow.hit": {
+      "files": [
+        "assets/sounds/dig/wood1.ogg",
+        "assets/sounds/dig/wood2.ogg"
+      ],
+      "category": "player",
+      "gain": 0.5,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 28,
+      "loop": false
+    },
+    "shield.block": {
+      "files": [
+        "assets/sounds/dig/wood3.ogg",
+        "assets/sounds/dig/stone1.ogg"
+      ],
+      "category": "player",
+      "gain": 0.68,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 24,
+      "loop": false
+    },
+    "sheep.shear": {
+      "files": [
+        "assets/sounds/dig/cloth3.ogg",
+        "assets/sounds/dig/cloth4.ogg"
+      ],
+      "category": "player",
+      "gain": 0.55,
+      "spatial": true,
+      "referenceDistance": 2,
+      "maxDistance": 20,
+      "loop": false
+    },
+    "villager.trade": {
+      "files": [
+        "assets/sounds/ui/toast/in.ogg"
+      ],
+      "category": "ui",
+      "gain": 0.45,
+      "spatial": false,
+      "referenceDistance": 1,
+      "maxDistance": 10,
+      "loop": false
+    }
+  },
+  "materials": {
+    "stone": {
+      "steps": "material.stone.step",
+      "land": "material.stone.land",
+      "hit": "material.stone.hit",
+      "break": "material.stone.break",
+      "place": "material.stone.place"
+    },
+    "wood": {
+      "steps": "material.wood.step",
+      "land": "material.wood.land",
+      "hit": "material.wood.hit",
+      "break": "material.wood.break",
+      "place": "material.wood.place"
+    },
+    "grass": {
+      "steps": "material.grass.step",
+      "land": "material.grass.land",
+      "hit": "material.grass.hit",
+      "break": "material.grass.break",
+      "place": "material.grass.place"
+    },
+    "dirt": {
+      "steps": "material.dirt.step",
+      "land": "material.dirt.land",
+      "hit": "material.dirt.hit",
+      "break": "material.dirt.break",
+      "place": "material.dirt.place"
+    },
+    "sand": {
+      "steps": "material.sand.step",
+      "land": "material.sand.land",
+      "hit": "material.sand.hit",
+      "break": "material.sand.break",
+      "place": "material.sand.place"
+    },
+    "gravel": {
+      "steps": "material.gravel.step",
+      "land": "material.gravel.land",
+      "hit": "material.gravel.hit",
+      "break": "material.gravel.break",
+      "place": "material.gravel.place"
+    },
+    "snow": {
+      "steps": "material.snow.step",
+      "land": "material.snow.land",
+      "hit": "material.snow.hit",
+      "break": "material.snow.break",
+      "place": "material.snow.place"
+    },
+    "cloth": {
+      "steps": "material.cloth.step",
+      "land": "material.cloth.land",
+      "hit": "material.cloth.hit",
+      "break": "material.cloth.break",
+      "place": "material.cloth.place"
+    }
+  },
+  "audit": {
+    "audioFilesInSuppliedPackage": 2780,
+    "inspectedBytes": 193378507,
+    "integratedFiles": 161,
+    "integratedBytes": 21228519,
+    "archiveCategories": {
+      "ambient": 184,
+      "block": 738,
+      "damage": 5,
+      "dig": 36,
+      "enchant": 17,
+      "entity": 238,
+      "event": 4,
+      "fire": 2,
+      "fireworks": 7,
+      "item": 169,
+      "liquid": 24,
+      "minecart": 5,
+      "mob": 1176,
+      "music": 29,
+      "note": 18,
+      "portal": 3,
+      "random": 37,
+      "records": 12,
+      "step": 59,
+      "tile": 2,
+      "ui": 15
+    },
+    "externalFiles": false,
+    "generatedAudio": false,
+    "lazyLoading": true
+  }
+}

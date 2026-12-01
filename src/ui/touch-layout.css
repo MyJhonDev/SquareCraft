@@ -1,0 +1,32 @@
+#ui{padding:0;--safe-top:env(safe-area-inset-top);--safe-bottom:env(safe-area-inset-bottom);--safe-left:env(safe-area-inset-left);--safe-right:env(safe-area-inset-right)}
+#touch-controls{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#touch-controls>.touch-button,.layout-stage>.touch-button{position:absolute;right:auto;bottom:auto;min-width:0;max-width:none;min-height:0;font-size:var(--control-font,10px);opacity:var(--control-opacity,1)}
+#touch-controls>.touch-tool,.layout-stage>.touch-tool{border-radius:8px}
+#touch-controls>.touch-move-zone,.layout-stage>.touch-move-zone{position:absolute;right:auto;bottom:auto;pointer-events:auto;touch-action:none;opacity:var(--control-opacity,1)}
+#touch-controls .touch-stick,.layout-stage .touch-stick{left:50%;top:50%;right:auto;bottom:auto;width:74%;height:74%;transform:translate(-50%,-50%)}
+#touch-controls .touch-stick-knob,.layout-stage .touch-stick-knob{width:40%;height:40%;margin:0}
+#touch-controls .touch-stick>span,.layout-stage .touch-stick>span{bottom:-20px;font-size:9px}
+#ui.has-touch-layout .bottom-hud{--hud-pixel:var(--mobile-hotbar-pixel);position:absolute;left:var(--mobile-hotbar-x);top:var(--mobile-hotbar-y);bottom:auto;transform:none;opacity:var(--mobile-hotbar-opacity,1)}
+#ui.has-touch-layout.touch-hotbar-hidden .bottom-hud{visibility:hidden;pointer-events:none}
+#ui[data-input=touch] #breath-bar{left:auto;right:0;transform:none;font-size:0}
+.touch-layout-editor{position:fixed;inset:0;z-index:80;background:#000;pointer-events:auto;color:#fff;font-family:inherit;--touch-opacity:.72;user-select:none;overscroll-behavior:none}
+.layout-stage{position:absolute;inset:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);overflow:hidden;touch-action:none}
+.layout-stage>.layout-widget{position:absolute;touch-action:none;cursor:grab;pointer-events:auto;transition:none}
+.layout-stage>.layout-widget:active{cursor:grabbing}
+.layout-widget.layout-selected{outline:2px solid #e4efa0;outline-offset:4px;z-index:2}
+.layout-widget.layout-disabled{opacity:.3!important;outline:1px dashed #777}
+.layout-stage .layout-hotbar-preview{position:absolute;opacity:var(--control-opacity,1)}
+.layout-hotbar-preview *{pointer-events:none!important}
+.layout-toolbar{position:absolute;left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));display:flex;align-items:center;gap:8px;z-index:5;max-width:calc(100% - 24px);pointer-events:none}
+.layout-toolbar>div{pointer-events:none;background:#111e;border:1px solid #333;padding:9px 12px;border-radius:7px}
+.layout-toolbar strong{display:block;font-size:14px}.layout-toolbar small{display:block;margin-top:4px;color:#aaa;font-size:10px}
+.layout-toolbar button,.layout-inspector button{pointer-events:auto;background:#222;color:#fff;border:1px solid #555;border-radius:7px;padding:9px 12px;min-height:38px;font:600 12px inherit}
+.layout-toolbar .layout-save{background:#d7e993;color:#182019;border-color:#d7e993}
+.layout-inspector{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);z-index:6;width:min(290px,calc(100% - 30px));background:#111f;border:1px solid #454545;border-radius:10px;padding:15px;box-shadow:0 12px 35px #0008}
+.layout-inspector[hidden]{display:none}
+.layout-inspector h3{font-size:15px;margin:0 0 12px}.layout-inspector label{font-size:11px;color:#d5d5d5;display:block;margin:10px 0}
+.layout-inspector label>span{display:flex;justify-content:space-between;margin-bottom:5px}.layout-inspector input[type=range]{width:100%;accent-color:#d7e993;touch-action:pan-x}.layout-inspector input[type=checkbox]{accent-color:#d7e993;margin-left:8px}
+.layout-inspector .layout-dimension{color:#888;font-size:10px}.layout-inspector .layout-reset{font-size:11px;padding:6px 9px;min-height:32px}
+.layout-show-inspector{position:absolute;left:calc(12px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));z-index:6;background:#222;border:1px solid #555;color:#fff;border-radius:7px;padding:9px 12px;font-size:12px;min-height:38px}
+@media(max-height:500px){.layout-inspector{width:260px;padding:11px}.layout-inspector label{margin:7px 0}.layout-toolbar small{display:none}.layout-toolbar strong{font-size:12px}}
+@media(max-width:600px){.layout-toolbar>div{display:none}.layout-toolbar{gap:6px}.layout-toolbar button{padding:8px;font-size:11px}.layout-inspector{top:42%}}

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "building",
+    "name": "Construção",
+    "categories": [
+      "building",
+      "rock",
+      "wood"
+    ],
+    "keys": [
+      "oakSlab",
+      "cobbleSlab",
+      "stoneBrickSlab",
+      "oakStairs",
+      "cobbleStairs",
+      "stoneBrickStairs",
+      "oakFence",
+      "oakFenceGate",
+      "oakDoor",
+      "oakTrapdoor",
+      "ladder",
+      "ironBlock",
+      "prismarine",
+      "prismarineBricks",
+      "darkPrismarine"
+    ]
+  },
+  {
+    "id": "decoration",
+    "name": "Decoração",
+    "categories": [
+      "decoration"
+    ],
+    "keys": [
+      "bed",
+      "bookshelf",
+      "glowstone",
+      "mossyCobble",
+      "mossyStoneBricks",
+      "chiseledStoneBricks",
+      "yellowStainedGlass",
+      "blueStainedGlass",
+      "torch",
+      "dandelion",
+      "poppy",
+      "cobweb",
+      "tnt",
+      "tubeCoralFan",
+      "brainCoralFan",
+      "bubbleCoralFan",
+      "fireCoralFan",
+      "hornCoralFan",
+      "tubeCoralBlock",
+      "brainCoralBlock",
+      "bubbleCoralBlock",
+      "fireCoralBlock",
+      "hornCoralBlock",
+      "seaLantern"
+    ]
+  },
+  {
+    "id": "nature",
+    "name": "Natureza",
+    "categories": [
+      "nature",
+      "plant",
+      "flora",
+      "soil",
+      "sand",
+      "foliage",
+      "log"
+    ],
+    "keys": [
+      "farmland",
+      "farmlandMoist",
+      "emeraldOre",
+      "wheatSeeds",
+      "seagrass",
+      "kelp"
+    ]
+  },
+  {
+    "id": "utility",
+    "name": "Ferramentas e materiais",
+    "categories": [
+      "tool",
+      "utility",
+      "resource",
+      "ore",
+      "fluid"
+    ],
+    "keys": [
+      "bucket",
+      "waterBucket",
+      "lavaBucket",
+      "lava",
+      "woodenHoe",
+      "stoneHoe",
+      "ironHoe",
+      "goldenHoe",
+      "diamondHoe",
+      "shears",
+      "flintSteel",
+      "workbench",
+      "chest",
+      "barrel",
+      "furnace",
+      "emerald",
+      "bone",
+      "boneMeal",
+      "gunpowder",
+      "leather",
+      "feather",
+      "egg",
+      "rottenFlesh",
+      "inkSac"
+    ]
+  },
+  {
+    "id": "combat",
+    "name": "Combate",
+    "categories": [],
+    "keys": [
+      "woodenSword",
+      "stoneSword",
+      "ironSword",
+      "goldenSword",
+      "diamondSword",
+      "bow",
+      "arrow",
+      "shield",
+      "leatherHelmet",
+      "leatherChestplate",
+      "leatherLeggings",
+      "leatherBoots",
+      "ironHelmet",
+      "ironChestplate",
+      "ironLeggings",
+      "ironBoots",
+      "goldenHelmet",
+      "goldenChestplate",
+      "goldenLeggings",
+      "goldenBoots",
+      "diamondHelmet",
+      "diamondChestplate",
+      "diamondLeggings",
+      "diamondBoots"
+    ]
+  },
+  {
+    "id": "food",
+    "name": "Alimentos",
+    "categories": [
+      "food"
+    ],
+    "keys": [
+      "carrot",
+      "potato",
+      "bakedPotato",
+      "beef",
+      "cookedBeef",
+      "porkchop",
+      "cookedPorkchop",
+      "chicken",
+      "cookedChicken",
+      "mutton",
+      "cookedMutton",
+      "cod",
+      "cookedCod",
+      "bread",
+      "apple"
+    ]
+  }
+]

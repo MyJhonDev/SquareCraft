@@ -1,0 +1,3427 @@
+{
+  "version": 1,
+  "arrays": {
+    "16x16": {
+      "url": "assets/derived/textures-16x16.bin",
+      "width": 16,
+      "height": 16,
+      "layers": 412,
+      "bytes": 421888,
+      "sha256": "96803f4f41a6d35075cedeba5fad6969f8f287b989798ca73eb266512ba22ecc"
+    },
+    "64x64": {
+      "url": "assets/derived/textures-64x64.bin",
+      "width": 64,
+      "height": 64,
+      "layers": 3,
+      "bytes": 49152,
+      "sha256": "81d26cdeecbb4e1534892236db9bfbb526bd7fdea590340e2401191b8ac0c440"
+    }
+  },
+  "textures": {
+    "andesite": {
+      "source": "textures/block/andesite.png",
+      "array": "16x16",
+      "layer": 0,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "apple": {
+      "source": "textures/item/apple.png",
+      "array": "16x16",
+      "layer": 1,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "barrel_bottom": {
+      "source": "textures/block/barrel_bottom.png",
+      "array": "16x16",
+      "layer": 2,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "barrel_side": {
+      "source": "textures/block/barrel_side.png",
+      "array": "16x16",
+      "layer": 3,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "barrel_top": {
+      "source": "textures/block/barrel_top.png",
+      "array": "16x16",
+      "layer": 4,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "basalt_side": {
+      "source": "textures/block/basalt_side.png",
+      "array": "16x16",
+      "layer": 5,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "basalt_top": {
+      "source": "textures/block/basalt_top.png",
+      "array": "16x16",
+      "layer": 6,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "bedrock": {
+      "source": "textures/block/bedrock.png",
+      "array": "16x16",
+      "layer": 7,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "birch_leaves": {
+      "source": "textures/block/birch_leaves.png",
+      "array": "16x16",
+      "layer": 8,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "birch_log": {
+      "source": "textures/block/birch_log.png",
+      "array": "16x16",
+      "layer": 9,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "birch_log_top": {
+      "source": "textures/block/birch_log_top.png",
+      "array": "16x16",
+      "layer": 10,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "birch_planks": {
+      "source": "textures/block/birch_planks.png",
+      "array": "16x16",
+      "layer": 11,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "blackstone": {
+      "source": "textures/block/blackstone.png",
+      "array": "16x16",
+      "layer": 12,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "blue_stained_glass": {
+      "source": "textures/block/blue_stained_glass.png",
+      "array": "16x16",
+      "layer": 13,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "blue_wool": {
+      "source": "textures/block/blue_wool.png",
+      "array": "16x16",
+      "layer": 14,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "bookshelf": {
+      "source": "textures/block/bookshelf.png",
+      "array": "16x16",
+      "layer": 15,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "bread": {
+      "source": "textures/item/bread.png",
+      "array": "16x16",
+      "layer": 16,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "brick": {
+      "source": "textures/item/brick.png",
+      "array": "16x16",
+      "layer": 17,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "bricks": {
+      "source": "textures/block/bricks.png",
+      "array": "16x16",
+      "layer": 18,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "cactus_bottom": {
+      "source": "textures/block/cactus_bottom.png",
+      "array": "16x16",
+      "layer": 19,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "cactus_side": {
+      "source": "textures/block/cactus_side.png",
+      "array": "16x16",
+      "layer": 20,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "cactus_top": {
+      "source": "textures/block/cactus_top.png",
+      "array": "16x16",
+      "layer": 21,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "cherry_leaves": {
+      "source": "textures/block/cherry_leaves.png",
+      "array": "16x16",
+      "layer": 22,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "cherry_log": {
+      "source": "textures/block/cherry_log.png",
+      "array": "16x16",
+      "layer": 23,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "cherry_log_top": {
+      "source": "textures/block/cherry_log_top.png",
+      "array": "16x16",
+      "layer": 24,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "cherry_planks": {
+      "source": "textures/block/cherry_planks.png",
+      "array": "16x16",
+      "layer": 25,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "chest_normal": {
+      "source": "textures/entity/chest/normal.png",
+      "array": "64x64",
+      "layer": 0,
+      "width": 64,
+      "height": 64,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "chiseled_stone_bricks": {
+      "source": "textures/block/chiseled_stone_bricks.png",
+      "array": "16x16",
+      "layer": 26,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "clay": {
+      "source": "textures/block/clay.png",
+      "array": "16x16",
+      "layer": 27,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "clay_ball": {
+      "source": "textures/item/clay_ball.png",
+      "array": "16x16",
+      "layer": 28,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "coal": {
+      "source": "textures/item/coal.png",
+      "array": "16x16",
+      "layer": 29,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "coal_ore": {
+      "source": "textures/block/coal_ore.png",
+      "array": "16x16",
+      "layer": 30,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "cobblestone": {
+      "source": "textures/block/cobblestone.png",
+      "array": "16x16",
+      "layer": 31,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "cobweb": {
+      "source": "textures/block/cobweb.png",
+      "array": "16x16",
+      "layer": 32,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "copper_ingot": {
+      "source": "textures/item/copper_ingot.png",
+      "array": "16x16",
+      "layer": 33,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "copper_ore": {
+      "source": "textures/block/copper_ore.png",
+      "array": "16x16",
+      "layer": 34,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "cracked_nether_bricks": {
+      "source": "textures/block/cracked_nether_bricks.png",
+      "array": "16x16",
+      "layer": 35,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "cracked_polished_blackstone_bricks": {
+      "source": "textures/block/cracked_polished_blackstone_bricks.png",
+      "array": "16x16",
+      "layer": 36,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "cracked_stone_bricks": {
+      "source": "textures/block/cracked_stone_bricks.png",
+      "array": "16x16",
+      "layer": 37,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "crafting_table_front": {
+      "source": "textures/block/crafting_table_front.png",
+      "array": "16x16",
+      "layer": 38,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "crafting_table_side": {
+      "source": "textures/block/crafting_table_side.png",
+      "array": "16x16",
+      "layer": 39,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "crafting_table_top": {
+      "source": "textures/block/crafting_table_top.png",
+      "array": "16x16",
+      "layer": 40,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "crimson_fungus": {
+      "source": "textures/block/crimson_fungus.png",
+      "array": "16x16",
+      "layer": 41,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "crimson_nylium": {
+      "source": "textures/block/crimson_nylium.png",
+      "array": "16x16",
+      "layer": 42,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "crimson_nylium_side": {
+      "source": "textures/block/crimson_nylium_side.png",
+      "array": "16x16",
+      "layer": 43,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "crimson_roots": {
+      "source": "textures/block/crimson_roots.png",
+      "array": "16x16",
+      "layer": 44,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "crimson_stem": {
+      "source": "textures/block/crimson_stem.png",
+      "array": "16x16",
+      "layer": 45,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [
+        {
+          "layer": 45,
+          "ticks": 10
+        },
+        {
+          "layer": 46,
+          "ticks": 10
+        },
+        {
+          "layer": 47,
+          "ticks": 10
+        },
+        {
+          "layer": 48,
+          "ticks": 10
+        },
+        {
+          "layer": 49,
+          "ticks": 10
+        }
+      ],
+      "interpolate": true
+    },
+    "crimson_stem_top": {
+      "source": "textures/block/crimson_stem_top.png",
+      "array": "16x16",
+      "layer": 50,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "dandelion": {
+      "source": "textures/block/dandelion.png",
+      "array": "16x16",
+      "layer": 51,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_0": {
+      "source": "textures/block/destroy_stage_0.png",
+      "array": "16x16",
+      "layer": 52,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_1": {
+      "source": "textures/block/destroy_stage_1.png",
+      "array": "16x16",
+      "layer": 53,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_2": {
+      "source": "textures/block/destroy_stage_2.png",
+      "array": "16x16",
+      "layer": 54,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_3": {
+      "source": "textures/block/destroy_stage_3.png",
+      "array": "16x16",
+      "layer": 55,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_4": {
+      "source": "textures/block/destroy_stage_4.png",
+      "array": "16x16",
+      "layer": 56,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_5": {
+      "source": "textures/block/destroy_stage_5.png",
+      "array": "16x16",
+      "layer": 57,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_6": {
+      "source": "textures/block/destroy_stage_6.png",
+      "array": "16x16",
+      "layer": 58,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_7": {
+      "source": "textures/block/destroy_stage_7.png",
+      "array": "16x16",
+      "layer": 59,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_8": {
+      "source": "textures/block/destroy_stage_8.png",
+      "array": "16x16",
+      "layer": 60,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "destroy_stage_9": {
+      "source": "textures/block/destroy_stage_9.png",
+      "array": "16x16",
+      "layer": 61,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "diamond": {
+      "source": "textures/item/diamond.png",
+      "array": "16x16",
+      "layer": 62,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "diamond_axe": {
+      "source": "textures/item/diamond_axe.png",
+      "array": "16x16",
+      "layer": 63,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "diamond_ore": {
+      "source": "textures/block/diamond_ore.png",
+      "array": "16x16",
+      "layer": 64,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "diamond_pickaxe": {
+      "source": "textures/item/diamond_pickaxe.png",
+      "array": "16x16",
+      "layer": 65,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "diamond_shovel": {
+      "source": "textures/item/diamond_shovel.png",
+      "array": "16x16",
+      "layer": 66,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "diamond_sword": {
+      "source": "textures/item/diamond_sword.png",
+      "array": "16x16",
+      "layer": 67,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "diorite": {
+      "source": "textures/block/diorite.png",
+      "array": "16x16",
+      "layer": 68,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "dirt": {
+      "source": "textures/block/dirt.png",
+      "array": "16x16",
+      "layer": 69,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "entity_bed_red": {
+      "source": "textures/entity/bed/red.png",
+      "array": "64x64",
+      "layer": 1,
+      "width": 64,
+      "height": 64,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "fern": {
+      "source": "textures/block/fern.png",
+      "array": "16x16",
+      "layer": 70,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "fire_0": {
+      "source": "textures/block/fire_0.png",
+      "array": "16x16",
+      "layer": 71,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [
+        {
+          "layer": 87,
+          "ticks": 1
+        },
+        {
+          "layer": 88,
+          "ticks": 1
+        },
+        {
+          "layer": 89,
+          "ticks": 1
+        },
+        {
+          "layer": 90,
+          "ticks": 1
+        },
+        {
+          "layer": 91,
+          "ticks": 1
+        },
+        {
+          "layer": 92,
+          "ticks": 1
+        },
+        {
+          "layer": 93,
+          "ticks": 1
+        },
+        {
+          "layer": 94,
+          "ticks": 1
+        },
+        {
+          "layer": 95,
+          "ticks": 1
+        },
+        {
+          "layer": 96,
+          "ticks": 1
+        },
+        {
+          "layer": 97,
+          "ticks": 1
+        },
+        {
+          "layer": 98,
+          "ticks": 1
+        },
+        {
+          "layer": 99,
+          "ticks": 1
+        },
+        {
+          "layer": 100,
+          "ticks": 1
+        },
+        {
+          "layer": 101,
+          "ticks": 1
+        },
+        {
+          "layer": 102,
+          "ticks": 1
+        },
+        {
+          "layer": 71,
+          "ticks": 1
+        },
+        {
+          "layer": 72,
+          "ticks": 1
+        },
+        {
+          "layer": 73,
+          "ticks": 1
+        },
+        {
+          "layer": 74,
+          "ticks": 1
+        },
+        {
+          "layer": 75,
+          "ticks": 1
+        },
+        {
+          "layer": 76,
+          "ticks": 1
+        },
+        {
+          "layer": 77,
+          "ticks": 1
+        },
+        {
+          "layer": 78,
+          "ticks": 1
+        },
+        {
+          "layer": 79,
+          "ticks": 1
+        },
+        {
+          "layer": 80,
+          "ticks": 1
+        },
+        {
+          "layer": 81,
+          "ticks": 1
+        },
+        {
+          "layer": 82,
+          "ticks": 1
+        },
+        {
+          "layer": 83,
+          "ticks": 1
+        },
+        {
+          "layer": 84,
+          "ticks": 1
+        },
+        {
+          "layer": 85,
+          "ticks": 1
+        },
+        {
+          "layer": 86,
+          "ticks": 1
+        }
+      ],
+      "interpolate": false
+    },
+    "flint": {
+      "source": "textures/item/flint.png",
+      "array": "16x16",
+      "layer": 103,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "flint_and_steel": {
+      "source": "textures/item/flint_and_steel.png",
+      "array": "16x16",
+      "layer": 104,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "furnace_front": {
+      "source": "textures/block/furnace_front.png",
+      "array": "16x16",
+      "layer": 105,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "furnace_front_on": {
+      "source": "textures/block/furnace_front_on.png",
+      "array": "16x16",
+      "layer": 106,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "furnace_side": {
+      "source": "textures/block/furnace_side.png",
+      "array": "16x16",
+      "layer": 107,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "furnace_top": {
+      "source": "textures/block/furnace_top.png",
+      "array": "16x16",
+      "layer": 108,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "glass": {
+      "source": "textures/block/glass.png",
+      "array": "16x16",
+      "layer": 109,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "glowstone": {
+      "source": "textures/block/glowstone.png",
+      "array": "16x16",
+      "layer": 110,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "gold_ingot": {
+      "source": "textures/item/gold_ingot.png",
+      "array": "16x16",
+      "layer": 111,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "golden_axe": {
+      "source": "textures/item/golden_axe.png",
+      "array": "16x16",
+      "layer": 112,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "golden_pickaxe": {
+      "source": "textures/item/golden_pickaxe.png",
+      "array": "16x16",
+      "layer": 113,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "golden_shovel": {
+      "source": "textures/item/golden_shovel.png",
+      "array": "16x16",
+      "layer": 114,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "golden_sword": {
+      "source": "textures/item/golden_sword.png",
+      "array": "16x16",
+      "layer": 115,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "granite": {
+      "source": "textures/block/granite.png",
+      "array": "16x16",
+      "layer": 116,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "grass_block_side": {
+      "source": "textures/block/grass_block_side.png",
+      "array": "16x16",
+      "layer": 117,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "grass_block_top": {
+      "source": "textures/block/grass_block_top.png",
+      "array": "16x16",
+      "layer": 118,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "gravel": {
+      "source": "textures/block/gravel.png",
+      "array": "16x16",
+      "layer": 119,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "hay_block_side": {
+      "source": "textures/block/hay_block_side.png",
+      "array": "16x16",
+      "layer": 120,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "hay_block_top": {
+      "source": "textures/block/hay_block_top.png",
+      "array": "16x16",
+      "layer": 121,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "ice": {
+      "source": "textures/block/ice.png",
+      "array": "16x16",
+      "layer": 122,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "iron_axe": {
+      "source": "textures/item/iron_axe.png",
+      "array": "16x16",
+      "layer": 123,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "iron_ingot": {
+      "source": "textures/item/iron_ingot.png",
+      "array": "16x16",
+      "layer": 124,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "iron_ore": {
+      "source": "textures/block/iron_ore.png",
+      "array": "16x16",
+      "layer": 125,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "iron_pickaxe": {
+      "source": "textures/item/iron_pickaxe.png",
+      "array": "16x16",
+      "layer": 126,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "iron_shovel": {
+      "source": "textures/item/iron_shovel.png",
+      "array": "16x16",
+      "layer": 127,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "iron_sword": {
+      "source": "textures/item/iron_sword.png",
+      "array": "16x16",
+      "layer": 128,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "lava_still": {
+      "source": "textures/block/lava_still.png",
+      "array": "16x16",
+      "layer": 129,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [
+        {
+          "layer": 129,
+          "ticks": 2
+        },
+        {
+          "layer": 130,
+          "ticks": 2
+        },
+        {
+          "layer": 131,
+          "ticks": 2
+        },
+        {
+          "layer": 132,
+          "ticks": 2
+        },
+        {
+          "layer": 133,
+          "ticks": 2
+        },
+        {
+          "layer": 134,
+          "ticks": 2
+        },
+        {
+          "layer": 135,
+          "ticks": 2
+        },
+        {
+          "layer": 136,
+          "ticks": 2
+        },
+        {
+          "layer": 137,
+          "ticks": 2
+        },
+        {
+          "layer": 138,
+          "ticks": 2
+        },
+        {
+          "layer": 139,
+          "ticks": 2
+        },
+        {
+          "layer": 140,
+          "ticks": 2
+        },
+        {
+          "layer": 141,
+          "ticks": 2
+        },
+        {
+          "layer": 142,
+          "ticks": 2
+        },
+        {
+          "layer": 143,
+          "ticks": 2
+        },
+        {
+          "layer": 144,
+          "ticks": 2
+        },
+        {
+          "layer": 145,
+          "ticks": 2
+        },
+        {
+          "layer": 146,
+          "ticks": 2
+        },
+        {
+          "layer": 147,
+          "ticks": 2
+        },
+        {
+          "layer": 148,
+          "ticks": 2
+        },
+        {
+          "layer": 147,
+          "ticks": 2
+        },
+        {
+          "layer": 146,
+          "ticks": 2
+        },
+        {
+          "layer": 145,
+          "ticks": 2
+        },
+        {
+          "layer": 144,
+          "ticks": 2
+        },
+        {
+          "layer": 143,
+          "ticks": 2
+        },
+        {
+          "layer": 142,
+          "ticks": 2
+        },
+        {
+          "layer": 141,
+          "ticks": 2
+        },
+        {
+          "layer": 140,
+          "ticks": 2
+        },
+        {
+          "layer": 139,
+          "ticks": 2
+        },
+        {
+          "layer": 138,
+          "ticks": 2
+        },
+        {
+          "layer": 137,
+          "ticks": 2
+        },
+        {
+          "layer": 136,
+          "ticks": 2
+        },
+        {
+          "layer": 135,
+          "ticks": 2
+        },
+        {
+          "layer": 134,
+          "ticks": 2
+        },
+        {
+          "layer": 133,
+          "ticks": 2
+        },
+        {
+          "layer": 132,
+          "ticks": 2
+        },
+        {
+          "layer": 131,
+          "ticks": 2
+        },
+        {
+          "layer": 130,
+          "ticks": 2
+        }
+      ],
+      "interpolate": false
+    },
+    "moss_block": {
+      "source": "textures/block/moss_block.png",
+      "array": "16x16",
+      "layer": 149,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "mossy_cobblestone": {
+      "source": "textures/block/mossy_cobblestone.png",
+      "array": "16x16",
+      "layer": 150,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "mossy_stone_bricks": {
+      "source": "textures/block/mossy_stone_bricks.png",
+      "array": "16x16",
+      "layer": 151,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "nether_bricks": {
+      "source": "textures/block/nether_bricks.png",
+      "array": "16x16",
+      "layer": 152,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "nether_portal": {
+      "source": "textures/block/nether_portal.png",
+      "array": "16x16",
+      "layer": 153,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [
+        {
+          "layer": 153,
+          "ticks": 1
+        },
+        {
+          "layer": 154,
+          "ticks": 1
+        },
+        {
+          "layer": 155,
+          "ticks": 1
+        },
+        {
+          "layer": 156,
+          "ticks": 1
+        },
+        {
+          "layer": 157,
+          "ticks": 1
+        },
+        {
+          "layer": 158,
+          "ticks": 1
+        },
+        {
+          "layer": 159,
+          "ticks": 1
+        },
+        {
+          "layer": 160,
+          "ticks": 1
+        },
+        {
+          "layer": 161,
+          "ticks": 1
+        },
+        {
+          "layer": 162,
+          "ticks": 1
+        },
+        {
+          "layer": 163,
+          "ticks": 1
+        },
+        {
+          "layer": 164,
+          "ticks": 1
+        },
+        {
+          "layer": 165,
+          "ticks": 1
+        },
+        {
+          "layer": 166,
+          "ticks": 1
+        },
+        {
+          "layer": 167,
+          "ticks": 1
+        },
+        {
+          "layer": 168,
+          "ticks": 1
+        },
+        {
+          "layer": 169,
+          "ticks": 1
+        },
+        {
+          "layer": 170,
+          "ticks": 1
+        },
+        {
+          "layer": 171,
+          "ticks": 1
+        },
+        {
+          "layer": 172,
+          "ticks": 1
+        },
+        {
+          "layer": 173,
+          "ticks": 1
+        },
+        {
+          "layer": 174,
+          "ticks": 1
+        },
+        {
+          "layer": 175,
+          "ticks": 1
+        },
+        {
+          "layer": 176,
+          "ticks": 1
+        },
+        {
+          "layer": 177,
+          "ticks": 1
+        },
+        {
+          "layer": 178,
+          "ticks": 1
+        },
+        {
+          "layer": 179,
+          "ticks": 1
+        },
+        {
+          "layer": 180,
+          "ticks": 1
+        },
+        {
+          "layer": 181,
+          "ticks": 1
+        },
+        {
+          "layer": 182,
+          "ticks": 1
+        },
+        {
+          "layer": 183,
+          "ticks": 1
+        },
+        {
+          "layer": 184,
+          "ticks": 1
+        }
+      ],
+      "interpolate": false
+    },
+    "nether_wart_block": {
+      "source": "textures/block/nether_wart_block.png",
+      "array": "16x16",
+      "layer": 185,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "netherrack": {
+      "source": "textures/block/netherrack.png",
+      "array": "16x16",
+      "layer": 186,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "oak_leaves": {
+      "source": "textures/block/oak_leaves.png",
+      "array": "16x16",
+      "layer": 187,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "oak_log": {
+      "source": "textures/block/oak_log.png",
+      "array": "16x16",
+      "layer": 188,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "oak_log_top": {
+      "source": "textures/block/oak_log_top.png",
+      "array": "16x16",
+      "layer": 189,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "oak_planks": {
+      "source": "textures/block/oak_planks.png",
+      "array": "16x16",
+      "layer": 190,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "obsidian": {
+      "source": "textures/block/obsidian.png",
+      "array": "16x16",
+      "layer": 191,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "polished_blackstone_bricks": {
+      "source": "textures/block/polished_blackstone_bricks.png",
+      "array": "16x16",
+      "layer": 192,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "poppy": {
+      "source": "textures/block/poppy.png",
+      "array": "16x16",
+      "layer": 193,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "raw_copper": {
+      "source": "textures/item/raw_copper.png",
+      "array": "16x16",
+      "layer": 194,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "raw_iron": {
+      "source": "textures/item/raw_iron.png",
+      "array": "16x16",
+      "layer": 195,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "red_nether_bricks": {
+      "source": "textures/block/red_nether_bricks.png",
+      "array": "16x16",
+      "layer": 196,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "red_sand": {
+      "source": "textures/block/red_sand.png",
+      "array": "16x16",
+      "layer": 197,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "red_wool": {
+      "source": "textures/block/red_wool.png",
+      "array": "16x16",
+      "layer": 198,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "sand": {
+      "source": "textures/block/sand.png",
+      "array": "16x16",
+      "layer": 199,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "sandstone": {
+      "source": "textures/block/sandstone.png",
+      "array": "16x16",
+      "layer": 200,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "sandstone_bottom": {
+      "source": "textures/block/sandstone_bottom.png",
+      "array": "16x16",
+      "layer": 201,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "sandstone_top": {
+      "source": "textures/block/sandstone_top.png",
+      "array": "16x16",
+      "layer": 202,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "short_grass": {
+      "source": "textures/block/short_grass.png",
+      "array": "16x16",
+      "layer": 203,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "shroomlight": {
+      "source": "textures/block/shroomlight.png",
+      "array": "16x16",
+      "layer": 204,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "snow": {
+      "source": "textures/block/snow.png",
+      "array": "16x16",
+      "layer": 205,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "soul_sand": {
+      "source": "textures/block/soul_sand.png",
+      "array": "16x16",
+      "layer": 206,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "soul_soil": {
+      "source": "textures/block/soul_soil.png",
+      "array": "16x16",
+      "layer": 207,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "spruce_leaves": {
+      "source": "textures/block/spruce_leaves.png",
+      "array": "16x16",
+      "layer": 208,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "spruce_log": {
+      "source": "textures/block/spruce_log.png",
+      "array": "16x16",
+      "layer": 209,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "spruce_log_top": {
+      "source": "textures/block/spruce_log_top.png",
+      "array": "16x16",
+      "layer": 210,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "spruce_planks": {
+      "source": "textures/block/spruce_planks.png",
+      "array": "16x16",
+      "layer": 211,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "stick": {
+      "source": "textures/item/stick.png",
+      "array": "16x16",
+      "layer": 212,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "stone": {
+      "source": "textures/block/stone.png",
+      "array": "16x16",
+      "layer": 213,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "stone_axe": {
+      "source": "textures/item/stone_axe.png",
+      "array": "16x16",
+      "layer": 214,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "stone_bricks": {
+      "source": "textures/block/stone_bricks.png",
+      "array": "16x16",
+      "layer": 215,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "stone_pickaxe": {
+      "source": "textures/item/stone_pickaxe.png",
+      "array": "16x16",
+      "layer": 216,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "stone_shovel": {
+      "source": "textures/item/stone_shovel.png",
+      "array": "16x16",
+      "layer": 217,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "stone_sword": {
+      "source": "textures/item/stone_sword.png",
+      "array": "16x16",
+      "layer": 218,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "terracotta": {
+      "source": "textures/block/terracotta.png",
+      "array": "16x16",
+      "layer": 219,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "torch": {
+      "source": "textures/block/torch.png",
+      "array": "16x16",
+      "layer": 220,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "warped_fungus": {
+      "source": "textures/block/warped_fungus.png",
+      "array": "16x16",
+      "layer": 221,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "warped_nylium": {
+      "source": "textures/block/warped_nylium.png",
+      "array": "16x16",
+      "layer": 222,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "warped_nylium_side": {
+      "source": "textures/block/warped_nylium_side.png",
+      "array": "16x16",
+      "layer": 223,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "warped_roots": {
+      "source": "textures/block/warped_roots.png",
+      "array": "16x16",
+      "layer": 224,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "warped_stem": {
+      "source": "textures/block/warped_stem.png",
+      "array": "16x16",
+      "layer": 225,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [
+        {
+          "layer": 225,
+          "ticks": 10
+        },
+        {
+          "layer": 226,
+          "ticks": 10
+        },
+        {
+          "layer": 227,
+          "ticks": 10
+        },
+        {
+          "layer": 228,
+          "ticks": 10
+        },
+        {
+          "layer": 229,
+          "ticks": 10
+        }
+      ],
+      "interpolate": true
+    },
+    "warped_stem_top": {
+      "source": "textures/block/warped_stem_top.png",
+      "array": "16x16",
+      "layer": 230,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "warped_wart_block": {
+      "source": "textures/block/warped_wart_block.png",
+      "array": "16x16",
+      "layer": 231,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "water_still": {
+      "source": "textures/block/water_still.png",
+      "array": "16x16",
+      "layer": 232,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [
+        {
+          "layer": 232,
+          "ticks": 2
+        },
+        {
+          "layer": 233,
+          "ticks": 2
+        },
+        {
+          "layer": 234,
+          "ticks": 2
+        },
+        {
+          "layer": 235,
+          "ticks": 2
+        },
+        {
+          "layer": 236,
+          "ticks": 2
+        },
+        {
+          "layer": 237,
+          "ticks": 2
+        },
+        {
+          "layer": 238,
+          "ticks": 2
+        },
+        {
+          "layer": 239,
+          "ticks": 2
+        },
+        {
+          "layer": 240,
+          "ticks": 2
+        },
+        {
+          "layer": 241,
+          "ticks": 2
+        },
+        {
+          "layer": 242,
+          "ticks": 2
+        },
+        {
+          "layer": 243,
+          "ticks": 2
+        },
+        {
+          "layer": 244,
+          "ticks": 2
+        },
+        {
+          "layer": 245,
+          "ticks": 2
+        },
+        {
+          "layer": 246,
+          "ticks": 2
+        },
+        {
+          "layer": 247,
+          "ticks": 2
+        },
+        {
+          "layer": 248,
+          "ticks": 2
+        },
+        {
+          "layer": 249,
+          "ticks": 2
+        },
+        {
+          "layer": 250,
+          "ticks": 2
+        },
+        {
+          "layer": 251,
+          "ticks": 2
+        },
+        {
+          "layer": 252,
+          "ticks": 2
+        },
+        {
+          "layer": 253,
+          "ticks": 2
+        },
+        {
+          "layer": 254,
+          "ticks": 2
+        },
+        {
+          "layer": 255,
+          "ticks": 2
+        },
+        {
+          "layer": 256,
+          "ticks": 2
+        },
+        {
+          "layer": 257,
+          "ticks": 2
+        },
+        {
+          "layer": 258,
+          "ticks": 2
+        },
+        {
+          "layer": 259,
+          "ticks": 2
+        },
+        {
+          "layer": 260,
+          "ticks": 2
+        },
+        {
+          "layer": 261,
+          "ticks": 2
+        },
+        {
+          "layer": 262,
+          "ticks": 2
+        },
+        {
+          "layer": 263,
+          "ticks": 2
+        }
+      ],
+      "interpolate": false
+    },
+    "wheat": {
+      "source": "textures/item/wheat.png",
+      "array": "16x16",
+      "layer": 264,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wheat_stage7": {
+      "source": "textures/block/wheat_stage7.png",
+      "array": "16x16",
+      "layer": 265,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "white_wool": {
+      "source": "textures/block/white_wool.png",
+      "array": "16x16",
+      "layer": 266,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "wooden_axe": {
+      "source": "textures/item/wooden_axe.png",
+      "array": "16x16",
+      "layer": 267,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wooden_pickaxe": {
+      "source": "textures/item/wooden_pickaxe.png",
+      "array": "16x16",
+      "layer": 268,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wooden_shovel": {
+      "source": "textures/item/wooden_shovel.png",
+      "array": "16x16",
+      "layer": 269,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wooden_sword": {
+      "source": "textures/item/wooden_sword.png",
+      "array": "16x16",
+      "layer": 270,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "yellow_stained_glass": {
+      "source": "textures/block/yellow_stained_glass.png",
+      "array": "16x16",
+      "layer": 271,
+      "width": 16,
+      "height": 16,
+      "alpha": "translucent",
+      "frames": [],
+      "interpolate": false
+    },
+    "yellow_wool": {
+      "source": "textures/block/yellow_wool.png",
+      "array": "16x16",
+      "layer": 272,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "shears": {
+      "source": "textures/item/shears.png",
+      "array": "16x16",
+      "layer": 273,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "farmland": {
+      "source": "textures/block/farmland.png",
+      "array": "16x16",
+      "layer": 274,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "farmland_moist": {
+      "source": "textures/block/farmland_moist.png",
+      "array": "16x16",
+      "layer": 275,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "wheat_stage0": {
+      "source": "textures/block/wheat_stage0.png",
+      "array": "16x16",
+      "layer": 276,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wheat_stage1": {
+      "source": "textures/block/wheat_stage1.png",
+      "array": "16x16",
+      "layer": 277,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wheat_stage2": {
+      "source": "textures/block/wheat_stage2.png",
+      "array": "16x16",
+      "layer": 278,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wheat_stage3": {
+      "source": "textures/block/wheat_stage3.png",
+      "array": "16x16",
+      "layer": 279,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wheat_stage4": {
+      "source": "textures/block/wheat_stage4.png",
+      "array": "16x16",
+      "layer": 280,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wheat_stage5": {
+      "source": "textures/block/wheat_stage5.png",
+      "array": "16x16",
+      "layer": 281,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "wheat_stage6": {
+      "source": "textures/block/wheat_stage6.png",
+      "array": "16x16",
+      "layer": 282,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "carrots_stage0": {
+      "source": "textures/block/carrots_stage0.png",
+      "array": "16x16",
+      "layer": 283,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "carrots_stage1": {
+      "source": "textures/block/carrots_stage1.png",
+      "array": "16x16",
+      "layer": 284,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "carrots_stage2": {
+      "source": "textures/block/carrots_stage2.png",
+      "array": "16x16",
+      "layer": 285,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "carrots_stage3": {
+      "source": "textures/block/carrots_stage3.png",
+      "array": "16x16",
+      "layer": 286,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "potatoes_stage0": {
+      "source": "textures/block/potatoes_stage0.png",
+      "array": "16x16",
+      "layer": 287,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "potatoes_stage1": {
+      "source": "textures/block/potatoes_stage1.png",
+      "array": "16x16",
+      "layer": 288,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "potatoes_stage2": {
+      "source": "textures/block/potatoes_stage2.png",
+      "array": "16x16",
+      "layer": 289,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "potatoes_stage3": {
+      "source": "textures/block/potatoes_stage3.png",
+      "array": "16x16",
+      "layer": 290,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "oak_door_bottom": {
+      "source": "textures/block/oak_door_bottom.png",
+      "array": "16x16",
+      "layer": 291,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "oak_door_top": {
+      "source": "textures/block/oak_door_top.png",
+      "array": "16x16",
+      "layer": 292,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "oak_trapdoor": {
+      "source": "textures/block/oak_trapdoor.png",
+      "array": "16x16",
+      "layer": 293,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "ladder_block": {
+      "source": "textures/block/ladder.png",
+      "array": "16x16",
+      "layer": 294,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "tnt_side": {
+      "source": "textures/block/tnt_side.png",
+      "array": "16x16",
+      "layer": 295,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "tnt_top": {
+      "source": "textures/block/tnt_top.png",
+      "array": "16x16",
+      "layer": 296,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "tnt_bottom": {
+      "source": "textures/block/tnt_bottom.png",
+      "array": "16x16",
+      "layer": 297,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "emerald_ore": {
+      "source": "textures/block/emerald_ore.png",
+      "array": "16x16",
+      "layer": 298,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "iron_block": {
+      "source": "textures/block/iron_block.png",
+      "array": "16x16",
+      "layer": 299,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_oak_door": {
+      "source": "textures/item/oak_door.png",
+      "array": "16x16",
+      "layer": 300,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_bow": {
+      "source": "textures/item/bow.png",
+      "array": "16x16",
+      "layer": 301,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_bow_pulling_0": {
+      "source": "textures/item/bow_pulling_0.png",
+      "array": "16x16",
+      "layer": 302,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_bow_pulling_1": {
+      "source": "textures/item/bow_pulling_1.png",
+      "array": "16x16",
+      "layer": 303,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_bow_pulling_2": {
+      "source": "textures/item/bow_pulling_2.png",
+      "array": "16x16",
+      "layer": 304,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_arrow": {
+      "source": "textures/item/arrow.png",
+      "array": "16x16",
+      "layer": 305,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "entity_shield_base": {
+      "source": "textures/entity/shield_base_nopattern.png",
+      "array": "64x64",
+      "layer": 2,
+      "width": 64,
+      "height": 64,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_leather_helmet": {
+      "source": "textures/item/leather_helmet.png",
+      "array": "16x16",
+      "layer": 306,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_leather_chestplate": {
+      "source": "textures/item/leather_chestplate.png",
+      "array": "16x16",
+      "layer": 307,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_leather_leggings": {
+      "source": "textures/item/leather_leggings.png",
+      "array": "16x16",
+      "layer": 308,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_leather_boots": {
+      "source": "textures/item/leather_boots.png",
+      "array": "16x16",
+      "layer": 309,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_iron_helmet": {
+      "source": "textures/item/iron_helmet.png",
+      "array": "16x16",
+      "layer": 310,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_iron_chestplate": {
+      "source": "textures/item/iron_chestplate.png",
+      "array": "16x16",
+      "layer": 311,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_iron_leggings": {
+      "source": "textures/item/iron_leggings.png",
+      "array": "16x16",
+      "layer": 312,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_iron_boots": {
+      "source": "textures/item/iron_boots.png",
+      "array": "16x16",
+      "layer": 313,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_golden_helmet": {
+      "source": "textures/item/golden_helmet.png",
+      "array": "16x16",
+      "layer": 314,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_golden_chestplate": {
+      "source": "textures/item/golden_chestplate.png",
+      "array": "16x16",
+      "layer": 315,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_golden_leggings": {
+      "source": "textures/item/golden_leggings.png",
+      "array": "16x16",
+      "layer": 316,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_golden_boots": {
+      "source": "textures/item/golden_boots.png",
+      "array": "16x16",
+      "layer": 317,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_diamond_helmet": {
+      "source": "textures/item/diamond_helmet.png",
+      "array": "16x16",
+      "layer": 318,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_diamond_chestplate": {
+      "source": "textures/item/diamond_chestplate.png",
+      "array": "16x16",
+      "layer": 319,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_diamond_leggings": {
+      "source": "textures/item/diamond_leggings.png",
+      "array": "16x16",
+      "layer": 320,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_diamond_boots": {
+      "source": "textures/item/diamond_boots.png",
+      "array": "16x16",
+      "layer": 321,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_bucket": {
+      "source": "textures/item/bucket.png",
+      "array": "16x16",
+      "layer": 322,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_water_bucket": {
+      "source": "textures/item/water_bucket.png",
+      "array": "16x16",
+      "layer": 323,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_lava_bucket": {
+      "source": "textures/item/lava_bucket.png",
+      "array": "16x16",
+      "layer": 324,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_wooden_hoe": {
+      "source": "textures/item/wooden_hoe.png",
+      "array": "16x16",
+      "layer": 325,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_stone_hoe": {
+      "source": "textures/item/stone_hoe.png",
+      "array": "16x16",
+      "layer": 326,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_iron_hoe": {
+      "source": "textures/item/iron_hoe.png",
+      "array": "16x16",
+      "layer": 327,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_golden_hoe": {
+      "source": "textures/item/golden_hoe.png",
+      "array": "16x16",
+      "layer": 328,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_diamond_hoe": {
+      "source": "textures/item/diamond_hoe.png",
+      "array": "16x16",
+      "layer": 329,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_wheat_seeds": {
+      "source": "textures/item/wheat_seeds.png",
+      "array": "16x16",
+      "layer": 330,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_carrot": {
+      "source": "textures/item/carrot.png",
+      "array": "16x16",
+      "layer": 331,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_potato": {
+      "source": "textures/item/potato.png",
+      "array": "16x16",
+      "layer": 332,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_baked_potato": {
+      "source": "textures/item/baked_potato.png",
+      "array": "16x16",
+      "layer": 333,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_bone": {
+      "source": "textures/item/bone.png",
+      "array": "16x16",
+      "layer": 334,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_bone_meal": {
+      "source": "textures/item/bone_meal.png",
+      "array": "16x16",
+      "layer": 335,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_gunpowder": {
+      "source": "textures/item/gunpowder.png",
+      "array": "16x16",
+      "layer": 336,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_emerald": {
+      "source": "textures/item/emerald.png",
+      "array": "16x16",
+      "layer": 337,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_leather": {
+      "source": "textures/item/leather.png",
+      "array": "16x16",
+      "layer": 338,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_feather": {
+      "source": "textures/item/feather.png",
+      "array": "16x16",
+      "layer": 339,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_egg": {
+      "source": "textures/item/egg.png",
+      "array": "16x16",
+      "layer": 340,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_rotten_flesh": {
+      "source": "textures/item/rotten_flesh.png",
+      "array": "16x16",
+      "layer": 341,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_ink_sac": {
+      "source": "textures/item/ink_sac.png",
+      "array": "16x16",
+      "layer": 342,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_beef": {
+      "source": "textures/item/beef.png",
+      "array": "16x16",
+      "layer": 343,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_cooked_beef": {
+      "source": "textures/item/cooked_beef.png",
+      "array": "16x16",
+      "layer": 344,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_porkchop": {
+      "source": "textures/item/porkchop.png",
+      "array": "16x16",
+      "layer": 345,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_cooked_porkchop": {
+      "source": "textures/item/cooked_porkchop.png",
+      "array": "16x16",
+      "layer": 346,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_chicken": {
+      "source": "textures/item/chicken.png",
+      "array": "16x16",
+      "layer": 347,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_cooked_chicken": {
+      "source": "textures/item/cooked_chicken.png",
+      "array": "16x16",
+      "layer": 348,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_mutton": {
+      "source": "textures/item/mutton.png",
+      "array": "16x16",
+      "layer": 349,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_cooked_mutton": {
+      "source": "textures/item/cooked_mutton.png",
+      "array": "16x16",
+      "layer": 350,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_cod": {
+      "source": "textures/item/cod.png",
+      "array": "16x16",
+      "layer": 351,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "item_cooked_cod": {
+      "source": "textures/item/cooked_cod.png",
+      "array": "16x16",
+      "layer": 352,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "seagrass": {
+      "source": "textures/block/seagrass.png",
+      "array": "16x16",
+      "layer": 353,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [
+        {
+          "layer": 353,
+          "ticks": 2
+        },
+        {
+          "layer": 354,
+          "ticks": 2
+        },
+        {
+          "layer": 355,
+          "ticks": 2
+        },
+        {
+          "layer": 356,
+          "ticks": 2
+        },
+        {
+          "layer": 357,
+          "ticks": 2
+        },
+        {
+          "layer": 358,
+          "ticks": 2
+        },
+        {
+          "layer": 359,
+          "ticks": 2
+        },
+        {
+          "layer": 360,
+          "ticks": 2
+        },
+        {
+          "layer": 361,
+          "ticks": 2
+        },
+        {
+          "layer": 362,
+          "ticks": 2
+        },
+        {
+          "layer": 363,
+          "ticks": 2
+        },
+        {
+          "layer": 364,
+          "ticks": 2
+        },
+        {
+          "layer": 365,
+          "ticks": 2
+        },
+        {
+          "layer": 366,
+          "ticks": 2
+        },
+        {
+          "layer": 367,
+          "ticks": 2
+        },
+        {
+          "layer": 368,
+          "ticks": 2
+        },
+        {
+          "layer": 369,
+          "ticks": 2
+        },
+        {
+          "layer": 370,
+          "ticks": 2
+        }
+      ],
+      "interpolate": false
+    },
+    "kelp_plant": {
+      "source": "textures/block/kelp_plant.png",
+      "array": "16x16",
+      "layer": 371,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [
+        {
+          "layer": 371,
+          "ticks": 2
+        },
+        {
+          "layer": 372,
+          "ticks": 2
+        },
+        {
+          "layer": 373,
+          "ticks": 2
+        },
+        {
+          "layer": 374,
+          "ticks": 2
+        },
+        {
+          "layer": 375,
+          "ticks": 2
+        },
+        {
+          "layer": 376,
+          "ticks": 2
+        },
+        {
+          "layer": 377,
+          "ticks": 2
+        },
+        {
+          "layer": 378,
+          "ticks": 2
+        },
+        {
+          "layer": 379,
+          "ticks": 2
+        },
+        {
+          "layer": 380,
+          "ticks": 2
+        },
+        {
+          "layer": 381,
+          "ticks": 2
+        },
+        {
+          "layer": 382,
+          "ticks": 2
+        },
+        {
+          "layer": 383,
+          "ticks": 2
+        },
+        {
+          "layer": 384,
+          "ticks": 2
+        },
+        {
+          "layer": 385,
+          "ticks": 2
+        },
+        {
+          "layer": 386,
+          "ticks": 2
+        },
+        {
+          "layer": 387,
+          "ticks": 2
+        },
+        {
+          "layer": 388,
+          "ticks": 2
+        },
+        {
+          "layer": 389,
+          "ticks": 2
+        },
+        {
+          "layer": 390,
+          "ticks": 2
+        }
+      ],
+      "interpolate": false
+    },
+    "tube_coral_fan": {
+      "source": "textures/block/tube_coral_fan.png",
+      "array": "16x16",
+      "layer": 391,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "brain_coral_fan": {
+      "source": "textures/block/brain_coral_fan.png",
+      "array": "16x16",
+      "layer": 392,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "bubble_coral_fan": {
+      "source": "textures/block/bubble_coral_fan.png",
+      "array": "16x16",
+      "layer": 393,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "fire_coral_fan": {
+      "source": "textures/block/fire_coral_fan.png",
+      "array": "16x16",
+      "layer": 394,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "horn_coral_fan": {
+      "source": "textures/block/horn_coral_fan.png",
+      "array": "16x16",
+      "layer": 395,
+      "width": 16,
+      "height": 16,
+      "alpha": "cutout",
+      "frames": [],
+      "interpolate": false
+    },
+    "tube_coral_block": {
+      "source": "textures/block/tube_coral_block.png",
+      "array": "16x16",
+      "layer": 396,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "brain_coral_block": {
+      "source": "textures/block/brain_coral_block.png",
+      "array": "16x16",
+      "layer": 397,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "bubble_coral_block": {
+      "source": "textures/block/bubble_coral_block.png",
+      "array": "16x16",
+      "layer": 398,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "fire_coral_block": {
+      "source": "textures/block/fire_coral_block.png",
+      "array": "16x16",
+      "layer": 399,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "horn_coral_block": {
+      "source": "textures/block/horn_coral_block.png",
+      "array": "16x16",
+      "layer": 400,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "prismarine": {
+      "source": "textures/block/prismarine.png",
+      "array": "16x16",
+      "layer": 401,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [
+        {
+          "layer": 401,
+          "ticks": 300
+        },
+        {
+          "layer": 402,
+          "ticks": 300
+        },
+        {
+          "layer": 401,
+          "ticks": 300
+        },
+        {
+          "layer": 403,
+          "ticks": 300
+        },
+        {
+          "layer": 401,
+          "ticks": 300
+        },
+        {
+          "layer": 404,
+          "ticks": 300
+        },
+        {
+          "layer": 401,
+          "ticks": 300
+        },
+        {
+          "layer": 402,
+          "ticks": 300
+        },
+        {
+          "layer": 403,
+          "ticks": 300
+        },
+        {
+          "layer": 402,
+          "ticks": 300
+        },
+        {
+          "layer": 404,
+          "ticks": 300
+        },
+        {
+          "layer": 402,
+          "ticks": 300
+        },
+        {
+          "layer": 401,
+          "ticks": 300
+        },
+        {
+          "layer": 403,
+          "ticks": 300
+        },
+        {
+          "layer": 402,
+          "ticks": 300
+        },
+        {
+          "layer": 403,
+          "ticks": 300
+        },
+        {
+          "layer": 404,
+          "ticks": 300
+        },
+        {
+          "layer": 403,
+          "ticks": 300
+        },
+        {
+          "layer": 401,
+          "ticks": 300
+        },
+        {
+          "layer": 404,
+          "ticks": 300
+        },
+        {
+          "layer": 402,
+          "ticks": 300
+        },
+        {
+          "layer": 404,
+          "ticks": 300
+        }
+      ],
+      "interpolate": true
+    },
+    "prismarine_bricks": {
+      "source": "textures/block/prismarine_bricks.png",
+      "array": "16x16",
+      "layer": 405,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "dark_prismarine": {
+      "source": "textures/block/dark_prismarine.png",
+      "array": "16x16",
+      "layer": 406,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [],
+      "interpolate": false
+    },
+    "sea_lantern": {
+      "source": "textures/block/sea_lantern.png",
+      "array": "16x16",
+      "layer": 407,
+      "width": 16,
+      "height": 16,
+      "alpha": "opaque",
+      "frames": [
+        {
+          "layer": 407,
+          "ticks": 5
+        },
+        {
+          "layer": 408,
+          "ticks": 5
+        },
+        {
+          "layer": 409,
+          "ticks": 5
+        },
+        {
+          "layer": 410,
+          "ticks": 5
+        },
+        {
+          "layer": 411,
+          "ticks": 5
+        }
+      ],
+      "interpolate": false
+    }
+  },
+  "tints": {
+    "grass": {
+      "source": "textures/colormap/grass.png",
+      "pixel": [
+        70,
+        70
+      ],
+      "rgb": [
+        106,
+        195,
+        84
+      ]
+    },
+    "foliage": {
+      "source": "textures/colormap/foliage.png",
+      "pixel": [
+        70,
+        70
+      ],
+      "rgb": [
+        69,
+        179,
+        41
+      ]
+    },
+    "dryGrass": {
+      "source": "textures/colormap/grass.png",
+      "pixel": [
+        190,
+        210
+      ],
+      "rgb": [
+        136,
+        182,
+        131
+      ]
+    }
+  }
+}

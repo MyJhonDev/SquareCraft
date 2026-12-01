@@ -1,0 +1,30 @@
+{
+  "name": "fronteira-voxel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fronteira is a browser-based voxel sandbox game (survival, building, crafting, multiplayer) built with Three.js, TypeScript and Vite.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/publish-multiplayer-server.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "profile": "node --import tsx scripts/profile-systems.ts",
+    "assets:build": "python scripts/asset_pipeline.py",
+    "assets:audit": "python scripts/asset_pipeline.py --audit",
+    "content:build": "python scripts/configure_content.py",
+    "server": "node server/main.mjs",
+    "server:check": "node server/main.mjs --check"
+  },
+  "dependencies": {
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@types/three": "^0.185.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.7"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

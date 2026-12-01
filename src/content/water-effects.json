@@ -1,0 +1,28 @@
+{
+  "bubble": {
+    "frames": ["textures/particle/bubble.png"],
+    "frameSeconds": 0.1,
+    "size": 0.18
+  },
+  "splash": {
+    "frames": [
+      "textures/particle/splash_0.png",
+      "textures/particle/splash_1.png",
+      "textures/particle/splash_2.png",
+      "textures/particle/splash_3.png"
+    ],
+    "frameSeconds": 0.09,
+    "size": 0.4
+  },
+  "pop": {
+    "frames": [
+      "textures/particle/bubble_pop_0.png",
+      "textures/particle/bubble_pop_1.png",
+      "textures/particle/bubble_pop_2.png",
+      "textures/particle/bubble_pop_3.png",
+      "textures/particle/bubble_pop_4.png"
+    ],
+    "frameSeconds": 0.06,
+    "size": 0.28
+  }
+}

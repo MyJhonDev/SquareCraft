@@ -1,0 +1,3 @@
+{$SERVER_DOMAIN} {
+  reverse_proxy fronteira:8787
+}

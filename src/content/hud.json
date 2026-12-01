@@ -1,0 +1,87 @@
+{
+  "source": "Supplied texture package only",
+  "assets": {
+    "hotbar": {
+      "path": "textures/gui/sprites/hud/hotbar.png",
+      "width": 182,
+      "height": 22
+    },
+    "selection": {
+      "path": "textures/gui/sprites/hud/hotbar_selection.png",
+      "width": 24,
+      "height": 23
+    },
+    "offhand": {
+      "path": "textures/gui/sprites/hud/hotbar_offhand_left.png",
+      "width": 29,
+      "height": 24
+    },
+    "heartEmpty": {
+      "path": "textures/gui/sprites/hud/heart/container.png",
+      "width": 9,
+      "height": 9
+    },
+    "heartFull": {
+      "path": "textures/gui/sprites/hud/heart/full.png",
+      "width": 9,
+      "height": 9
+    },
+    "heartHalf": {
+      "path": "textures/gui/sprites/hud/heart/half.png",
+      "width": 9,
+      "height": 9
+    },
+    "foodEmpty": {
+      "path": "textures/gui/sprites/hud/food_empty.png",
+      "width": 9,
+      "height": 9
+    },
+    "foodFull": {
+      "path": "textures/gui/sprites/hud/food_full.png",
+      "width": 9,
+      "height": 9
+    },
+    "foodHalf": {
+      "path": "textures/gui/sprites/hud/food_half.png",
+      "width": 9,
+      "height": 9
+    },
+    "airEmpty": {
+      "path": "textures/gui/sprites/hud/air_empty.png",
+      "width": 9,
+      "height": 9
+    },
+    "airFull": {
+      "path": "textures/gui/sprites/hud/air.png",
+      "width": 9,
+      "height": 9
+    },
+    "airHalf": {
+      "path": "textures/gui/sprites/hud/air_bursting.png",
+      "width": 9,
+      "height": 9
+    },
+    "crosshair": {
+      "path": "textures/gui/sprites/hud/crosshair.png",
+      "width": 15,
+      "height": 15
+    }
+  },
+  "armorAssets": {
+    "armorEmpty": {
+      "path": "textures/gui/sprites/hud/armor_empty.png",
+      "width": 9,
+      "height": 9
+    },
+    "armorFull": {
+      "path": "textures/gui/sprites/hud/armor_full.png",
+      "width": 9,
+      "height": 9
+    },
+    "armorHalf": {
+      "path": "textures/gui/sprites/hud/armor_half.png",
+      "width": 9,
+      "height": 9
+    }
+  }
+}

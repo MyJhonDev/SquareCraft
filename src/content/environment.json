@@ -1,0 +1,7 @@
+{
+  "sun":"textures/environment/sun.png",
+  "moon":"textures/environment/moon_phases.png",
+  "clouds":"textures/environment/clouds.png",
+  "rain":"textures/environment/rain.png",
+  "moonColumns":4,"moonRows":2
+}

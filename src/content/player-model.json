@@ -1,0 +1,18 @@
+{
+  "url": "assets/models/minecraft_-_steve.glb",
+  "bytes": 9060,
+  "height": 1.8,
+  "yawCorrection": 3.141592653589793,
+  "vertices": 144,
+  "parts": {
+    "head": {"start": 24, "count": 24},
+    "body": {"start": 0, "count": 24},
+    "leftArm": {"start": 48, "count": 24},
+    "rightArm": {"start": 72, "count": 24},
+    "leftLeg": {"start": 96, "count": 24},
+    "rightLeg": {"start": 120, "count": 24}
+  },
+  "credit": "Minecraft - Steve · Vincent Yanez · CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/minecraft-steve-cb228dcc137042cc9a3dc588758cc6e9",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}

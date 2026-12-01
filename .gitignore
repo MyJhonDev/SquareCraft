@@ -1,0 +1,14 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local multiplayer server state (never commit world data or secrets)
+server-data/
+server-config.json
+server/*.local.json
+
+# Scratch files
+.tmp/
+*.log
+*.tar.gz
+.DS_Store
